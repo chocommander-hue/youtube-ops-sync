@@ -1,0 +1,741 @@
+{
+  "task_id": "KR-KP-COMPARE-15MIN",
+  "series_ko": "군사력 전격 비교",
+  "episode": 1,
+  "title_ko": "[가상 비교 / 군사력 분석] 대한민국 vs 북한 군사력 전격 비교 (15분 특별판)",
+  "channel_ko": "세계전쟁의 모든것",
+  "total_duration_sec": 873,
+  "total_chars": 7351,
+  "tts_rate": "+15%",
+  "tts_voice": "ko-KR-InJoonNeural",
+  "voice_policy_ko": "한국어 음성 내레이션 + 한국어 화면 자막",
+  "fiction_notice_ko": "본 영상은 공개 자료(Global Firepower 2026·SIPRI)를 바탕으로 한 군사력 비교 분석이며, 특정 국가·국민·정치인을 비하하거나 실제 전쟁을 선동하지 않습니다. 일부 연출은 이해를 돕기 위한 가상 이미지입니다.",
+  "tts_rules_ko": "숫자 및 영문 알파벳 없는 쉬운 한국어. 장면별 문장 단위 한국어 자막. 실제 음성 길이 미측정이며 최종 합성은 유직1(피클) 담당. 900초 미만 실측 검증 필요.",
+  "source_urls": {
+    "gfp_s": "https://www.globalfirepower.com/country-military-strength-detail.php?country_id=south-korea",
+    "gfp_n": "https://www.globalfirepower.com/country-military-strength-detail.php?country_id=north-korea",
+    "sipri": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025",
+    "sipri_m": "https://www.sipri.org/databases/milex/sources-and-methods"
+  },
+  "source_checked_ko": "Global Firepower 2026 원문 2026-12-25 확인, SIPRI 2025 군사비 보고서 및 방법론",
+  "chapters": [
+    {
+      "id": "S01",
+      "scene_id": "S01",
+      "part": "hook",
+      "episode_ref": "훅",
+      "chapter_title_ko": "세계 순위와 자료의 의미",
+      "scene_title_ko": "세계 순위와 그 의미",
+      "duration_sec": 36,
+      "start_sec": 0,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Two neutral exhibit panels with abstract scale shapes, no flags, documentary composition. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Two neutral exhibit panels with abstract scale shapes, no flags, documentary composition. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s01.png",
+      "image_file": "assets/kr_kp_compare/s01.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "대한민국과 북한의 군사력 순위는 왜 이렇게 차이가 날까요. 민간 비교 자료인 Global Firepower 2026년판에서 대한민국은 5위, 북한은 31위입니다. 이 순위는 145개국을 대상으로 여러 공개 수치와 추정치를 종합한 결과입니다. 하지만 순위만으로 전쟁의 결과를 알 수 있는 것은 아닙니다. 이번 영상은 공개 자료에 나타난 수량과 지출을 같은 기준으로 비교합니다. 특정 나라나 국민을 비하하지 않으며 실제 전쟁을 선동하지 않습니다. 화면에 보이는 장비와 장소는 이해를 돕는 가상의 이미지입니다. 먼저 나라별 지출 추정부터 살펴보겠습니다.",
+      "say": "대한민국과 북한의 군사력 순위는 왜 이렇게 차이가 날까요. 민간 비교 자료인 글로벌 파이어파워 이천이십육 년판에서 대한민국은 오위, 북한은 삼십일위입니다. 이 순위는 백사십오 개국을 대상으로 여러 공개 수치와 추정치를 종합한 결과입니다. 하지만 순위만으로 전쟁의 결과를 알 수 있는 것은 아닙니다. 이번 영상은 공개 자료에 나타난 수량과 지출을 같은 기준으로 비교합니다. 특정 나라나 국민을 비하하지 않으며 실제 전쟁을 선동하지 않습니다. 화면에 보이는 장비와 장소는 이해를 돕는 가상의 이미지입니다. 먼저 나라별 지출 추정부터 살펴보겠습니다.",
+      "char_count": 304,
+      "subtitle_ko": "대한민국과 북한의 군사력 순위는 왜 이렇게 차이가 날까요.\n민간 비교 자료인 Global Firepower 2026년판에서 대한민국은 5위, 북한은 31위입니다.\n이 순위는 145개국을 대상으로 여러 공개 수치와 추정치를 종합한 결과입니다.\n하지만 순위만으로 전쟁의 결과를 알 수 있는 것은 아닙니다.\n이번 영상은 공개 자료에 나타난 수량과 지출을 같은 기준으로 비교합니다.\n특정 나라나 국민을 비하하지 않으며 실제 전쟁을 선동하지 않습니다.\n화면에 보이는 장비와 장소는 이해를 돕는 가상의 이미지입니다.\n먼저 나라별 지출 추정부터 살펴보겠습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "글로벌 파이어파워 이천이십육 년판",
+          "narration_ko": "Global Firepower 2026년판"
+        },
+        {
+          "say": "오위",
+          "narration_ko": "5위"
+        },
+        {
+          "say": "삼십일위",
+          "narration_ko": "31위"
+        },
+        {
+          "say": "백사십오 개국",
+          "narration_ko": "145개국"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "scene_id": "S02",
+      "part": "part2",
+      "episode_ref": "2장",
+      "chapter_title_ko": "국방 예산과 경제",
+      "scene_title_ko": "국방 예산이란 무엇인가",
+      "duration_sec": 39,
+      "start_sec": 36,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Neutral desk with budget notebook, pencil and unlabeled bar-like graphics, calm lighting. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Neutral desk with budget notebook, pencil and unlabeled bar-like graphics, calm lighting. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s02.png",
+      "image_file": "assets/kr_kp_compare/s02.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "글로벌 파이어파워의 2026년판 국가별 자료에서 국방 예산으로 제시한 값은 대한민국이 448억 달러, 북한이 47.5억 달러입니다. 같은 자료의 같은 항목에서 가져온 수치입니다. 두 값을 나누면 대한민국의 예산이 북한의 약 9.4배로 나타납니다. 여기서 주의할 점은 이것이 실제로 모든 지출을 확인한 회계 장부가 아니라는 것입니다. 나라별 예산 공개 방식이 다르고, 외부에서 확인하기 어려운 지출도 존재합니다. 특히 북한의 수치는 공개 정보에 기반한 추정치로 봐야 합니다. 돈으로 표시한 값은 이해하기 쉽지만 그것이 어떤 결과를 만드는지까지 자동으로 설명하지는 않습니다.",
+      "say": "글로벌 파이어파워의 이천이십육 년판 국가별 자료에서 국방 예산으로 제시한 값은 대한민국이 사백사십팔억 달러, 북한이 사십칠 점 오억 달러입니다. 같은 자료의 같은 항목에서 가져온 수치입니다. 두 값을 나누면 대한민국의 예산이 북한의 약 구 점 사 배로 나타납니다. 여기서 주의할 점은 이것이 실제로 모든 지출을 확인한 회계 장부가 아니라는 것입니다. 나라별 예산 공개 방식이 다르고, 외부에서 확인하기 어려운 지출도 존재합니다. 특히 북한의 수치는 공개 정보에 기반한 추정치로 봐야 합니다. 돈으로 표시한 값은 이해하기 쉽지만 그것이 어떤 결과를 만드는지까지 자동으로 설명하지는 않습니다.",
+      "char_count": 329,
+      "subtitle_ko": "글로벌 파이어파워의 2026년판 국가별 자료에서 국방 예산으로 제시한 값은 대한민국이 448억 달러, 북한이 47.5억 달러입니다.\n같은 자료의 같은 항목에서 가져온 수치입니다.\n두 값을 나누면 대한민국의 예산이 북한의 약 9.4배로 나타납니다.\n여기서 주의할 점은 이것이 실제로 모든 지출을 확인한 회계 장부가 아니라는 것입니다.\n나라별 예산 공개 방식이 다르고, 외부에서 확인하기 어려운 지출도 존재합니다.\n특히 북한의 수치는 공개 정보에 기반한 추정치로 봐야 합니다.\n돈으로 표시한 값은 이해하기 쉽지만 그것이 어떤 결과를 만드는지까지 자동으로 설명하지는 않습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료.",
+      "notation_map": [
+        {
+          "say": "이천이십육 년판",
+          "narration_ko": "2026년판"
+        },
+        {
+          "say": "사백사십팔억 달러",
+          "narration_ko": "448억 달러"
+        },
+        {
+          "say": "사십칠 점 오억 달러",
+          "narration_ko": "47.5억 달러"
+        },
+        {
+          "say": "구 점 사 배",
+          "narration_ko": "9.4배"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "scene_id": "S03",
+      "part": "part2",
+      "episode_ref": "2장",
+      "chapter_title_ko": "국방 예산과 경제",
+      "scene_title_ko": "같아 보이는 서로 다른 숫자",
+      "duration_sec": 39,
+      "start_sec": 75,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Coin stacks with simple abstract comparison bars, no text or values, educational tabletop photograph. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Coin stacks with simple abstract comparison bars, no text or values, educational tabletop photograph. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s03.png",
+      "image_file": "assets/kr_kp_compare/s03.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "다른 연구 기관의 자료를 살펴보면 비슷해 보이지만 뜻이 다른 수치를 만납니다. 스톡홀름 국제평화연구소는 보통 SIPRI라고 부릅니다. 이 기관의 2025년 세계 군사비 보고서에는 대한민국의 군사비 지출이 478억 달러로 제시되어 있습니다. 앞서 본 국방 예산 추정과는 조사 시점과 항목의 뜻이 다릅니다. 따라서 어느 숫자가 틀렸다고 단정하지 말고 무엇을 계산한 값인지 먼저 살펴야 합니다. 북한에 대해서는 2018년 이후 비교 가능한 시프리 자료가 제공되지 않습니다. 그래서 한쪽의 군사비 지출과 다른 쪽의 예산 추정치를 그대로 나누어 같은 출처의 비교인 것처럼 말하지 않겠습니다.",
+      "say": "다른 연구 기관의 자료를 살펴보면 비슷해 보이지만 뜻이 다른 수치를 만납니다. 스톡홀름 국제평화연구소는 보통 시프리라고 부릅니다. 이 기관의 이천이십오 년 세계 군사비 보고서에는 대한민국의 군사비 지출이 사백칠십팔억 달러로 제시되어 있습니다. 앞서 본 국방 예산 추정과는 조사 시점과 항목의 뜻이 다릅니다. 따라서 어느 숫자가 틀렸다고 단정하지 말고 무엇을 계산한 값인지 먼저 살펴야 합니다. 북한에 대해서는 이천십팔 년 이후 비교 가능한 시프리 자료가 제공되지 않습니다. 그래서 한쪽의 군사비 지출과 다른 쪽의 예산 추정치를 그대로 나누어 같은 출처의 비교인 것처럼 말하지 않겠습니다.",
+      "char_count": 328,
+      "subtitle_ko": "다른 연구 기관의 자료를 살펴보면 비슷해 보이지만 뜻이 다른 수치를 만납니다.\n스톡홀름 국제평화연구소는 보통 SIPRI라고 부릅니다.\n이 기관의 2025년 세계 군사비 보고서에는 대한민국의 군사비 지출이 478억 달러로 제시되어 있습니다.\n앞서 본 국방 예산 추정과는 조사 시점과 항목의 뜻이 다릅니다.\n따라서 어느 숫자가 틀렸다고 단정하지 말고 무엇을 계산한 값인지 먼저 살펴야 합니다.\n북한에 대해서는 2018년 이후 비교 가능한 시프리 자료가 제공되지 않습니다.\n그래서 한쪽의 군사비 지출과 다른 쪽의 예산 추정치를 그대로 나누어 같은 출처의 비교인 것처럼 말하지 않겠습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료.",
+      "notation_map": [
+        {
+          "say": "시프리",
+          "narration_ko": "SIPRI"
+        },
+        {
+          "say": "이천이십오 년",
+          "narration_ko": "2025년"
+        },
+        {
+          "say": "사백칠십팔억 달러",
+          "narration_ko": "478억 달러"
+        },
+        {
+          "say": "이천십팔 년",
+          "narration_ko": "2018년"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "scene_id": "S04",
+      "part": "part2",
+      "episode_ref": "2장",
+      "chapter_title_ko": "국방 예산과 경제",
+      "scene_title_ko": "경제와 국방 지출을 구분하기",
+      "duration_sec": 43,
+      "start_sec": 114,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic factory exterior, ordinary infrastructure, no identifiable facility or country markings, peaceful scene. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic factory exterior, ordinary infrastructure, no identifiable facility or country markings, peaceful scene. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s04.png",
+      "image_file": "assets/kr_kp_compare/s04.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "군사비는 돈으로 표현한 값이지만 그것이 한 나라의 경제 규모 전체를 뜻하지는 않습니다. 경제력을 비교하려면 별도의 경제 자료가 필요합니다. 이번에는 확인한 국방 예산 항목과 군사비 지출 항목만 사용하겠습니다. 국방비에는 사람들의 급여와 교육, 시설 유지 비용 등 다양한 지출이 포함될 수 있습니다. 한 해의 예산이 많다고 해서 모든 장비가 늘어나는 것은 아니며, 예산이 적다고 해서 그 나라의 모든 비용을 알 수 있는 것도 아닙니다. 환율이 달라지면 같은 돈의 가치를 외국 화폐로 바꿨을 때 표시되는 값도 달라질 수 있습니다. 자료를 올바르게 비교하려면 돈의 단위와 기준 연도, 항목의 정의를 함께 살펴야 합니다. 다음은 사람의 수를 비교해 보겠습니다.",
+      "say": "군사비는 돈으로 표현한 값이지만 그것이 한 나라의 경제 규모 전체를 뜻하지는 않습니다. 경제력을 비교하려면 별도의 경제 자료가 필요합니다. 이번에는 확인한 국방 예산 항목과 군사비 지출 항목만 사용하겠습니다. 국방비에는 사람들의 급여와 교육, 시설 유지 비용 등 다양한 지출이 포함될 수 있습니다. 한 해의 예산이 많다고 해서 모든 장비가 늘어나는 것은 아니며, 예산이 적다고 해서 그 나라의 모든 비용을 알 수 있는 것도 아닙니다. 환율이 달라지면 같은 돈의 가치를 외국 화폐로 바꿨을 때 표시되는 값도 달라질 수 있습니다. 자료를 올바르게 비교하려면 돈의 단위와 기준 연도, 항목의 정의를 함께 살펴야 합니다. 다음은 사람의 수를 비교해 보겠습니다.",
+      "char_count": 365,
+      "subtitle_ko": "군사비는 돈으로 표현한 값이지만 그것이 한 나라의 경제 규모 전체를 뜻하지는 않습니다.\n경제력을 비교하려면 별도의 경제 자료가 필요합니다.\n이번에는 확인한 국방 예산 항목과 군사비 지출 항목만 사용하겠습니다.\n국방비에는 사람들의 급여와 교육, 시설 유지 비용 등 다양한 지출이 포함될 수 있습니다.\n한 해의 예산이 많다고 해서 모든 장비가 늘어나는 것은 아니며, 예산이 적다고 해서 그 나라의 모든 비용을 알 수 있는 것도 아닙니다.\n환율이 달라지면 같은 돈의 가치를 외국 화폐로 바꿨을 때 표시되는 값도 달라질 수 있습니다.\n자료를 올바르게 비교하려면 돈의 단위와 기준 연도, 항목의 정의를 함께 살펴야 합니다.\n다음은 사람의 수를 비교해 보겠습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료.",
+      "notation_map": []
+    },
+    {
+      "id": "S05",
+      "scene_id": "S05",
+      "part": "part2",
+      "episode_ref": "3장",
+      "chapter_title_ko": "현역·예비 인원",
+      "scene_title_ko": "현역 인원과 추정치",
+      "duration_sec": 40,
+      "start_sec": 157,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic inactive personnel at a quiet formal public ceremony, no weapons, badges, rank or national insignia. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic inactive personnel at a quiet formal public ceremony, no weapons, badges, rank or national insignia. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s05.png",
+      "image_file": "assets/kr_kp_compare/s05.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "글로벌 파이어파워의 현역 병력 항목에서 대한민국은 450,000명, 북한은 1,320,000명으로 추정됩니다. 같은 항목의 수량을 나누면 북한의 현역 인원 추정치가 대한민국보다 약 2.9배로 나타납니다. 이 비교는 사람의 수를 세는 방식입니다. 숫자에 포함된 사람이 실제로 어떤 일을 하는지 모두 알려 주는 것은 아닙니다. 같은 현역 인원이라도 서로 다른 직종과 역할을 맡을 수 있습니다. 또한 나라별 통계 작성 방식과 공개 시기가 다를 수 있습니다. 앞서 제시된 앱의 대한민국 현역 500,000명과 달리 현재 확인한 글로벌 파이어파워 표에서는 450,000명을 사용합니다. 자료의 변경 가능성을 표시하는 이유입니다.",
+      "say": "글로벌 파이어파워의 현역 병력 항목에서 대한민국은 사십오만 명, 북한은 백삼십이만 명으로 추정됩니다. 같은 항목의 수량을 나누면 북한의 현역 인원 추정치가 대한민국보다 약 이 점 구 배로 나타납니다. 이 비교는 사람의 수를 세는 방식입니다. 숫자에 포함된 사람이 실제로 어떤 일을 하는지 모두 알려 주는 것은 아닙니다. 같은 현역 인원이라도 서로 다른 직종과 역할을 맡을 수 있습니다. 또한 나라별 통계 작성 방식과 공개 시기가 다를 수 있습니다. 앞서 제시된 앱의 대한민국 현역 오십만 명과 달리 현재 확인한 글로벌 파이어파워 표에서는 사십오만 명을 사용합니다. 자료의 변경 가능성을 표시하는 이유입니다.",
+      "char_count": 339,
+      "subtitle_ko": "글로벌 파이어파워의 현역 병력 항목에서 대한민국은 450,000명, 북한은 1,320,000명으로 추정됩니다.\n같은 항목의 수량을 나누면 북한의 현역 인원 추정치가 대한민국보다 약 2.9배로 나타납니다.\n이 비교는 사람의 수를 세는 방식입니다.\n숫자에 포함된 사람이 실제로 어떤 일을 하는지 모두 알려 주는 것은 아닙니다.\n같은 현역 인원이라도 서로 다른 직종과 역할을 맡을 수 있습니다.\n또한 나라별 통계 작성 방식과 공개 시기가 다를 수 있습니다.\n앞서 제시된 앱의 대한민국 현역 500,000명과 달리 현재 확인한 글로벌 파이어파워 표에서는 450,000명을 사용합니다.\n자료의 변경 가능성을 표시하는 이유입니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "사십오만 명",
+          "narration_ko": "450,000명"
+        },
+        {
+          "say": "백삼십이만 명",
+          "narration_ko": "1,320,000명"
+        },
+        {
+          "say": "이 점 구 배",
+          "narration_ko": "2.9배"
+        },
+        {
+          "say": "오십만 명",
+          "narration_ko": "500,000명"
+        },
+        {
+          "say": "사십오만 명",
+          "narration_ko": "450,000명"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "scene_id": "S06",
+      "part": "part2",
+      "episode_ref": "3장",
+      "chapter_title_ko": "현역·예비 인원",
+      "scene_title_ko": "현역과 예비 인원을 구분하는 이유",
+      "duration_sec": 43,
+      "start_sec": 197,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Classroom discussion and notebooks, anonymous adult figures, no military drill or identifiable institution. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Classroom discussion and notebooks, anonymous adult figures, no military drill or identifiable institution. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s06.png",
+      "image_file": "assets/kr_kp_compare/s06.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "예비 인원은 현역 인원과 다른 항목입니다. 같은 자료의 예비 인원 추정치는 대한민국이 3,100,000명, 북한이 560,000명입니다. 숫자가 큰 쪽이 어느 항목에서나 높게 나온 것은 아닙니다. 나라별 병역 제도와 집계 조건이 서로 다르기 때문입니다. 예비 인원 수와 실제 복무 인원은 같은 뜻이 아닙니다. 현역과 예비 인원을 더해 하나의 숫자를 만드는 것도 출처의 항목 구분을 흐릴 수 있습니다. 사람을 단지 숫자로만 바라보면 그들이 가진 일상과 가족, 사회에서의 역할을 놓치게 됩니다. 숫자를 보고 질문을 만들 수는 있지만 자료에 없는 답까지 만들어서는 안 됩니다. 그래서 이번 비교는 수량의 차이만 살피고 실제 전쟁이나 병력의 운용을 가정하지 않습니다.",
+      "say": "예비 인원은 현역 인원과 다른 항목입니다. 같은 자료의 예비 인원 추정치는 대한민국이 삼백십만 명, 북한이 오십육만 명입니다. 숫자가 큰 쪽이 어느 항목에서나 높게 나온 것은 아닙니다. 나라별 병역 제도와 집계 조건이 서로 다르기 때문입니다. 예비 인원 수와 실제 복무 인원은 같은 뜻이 아닙니다. 현역과 예비 인원을 더해 하나의 숫자를 만드는 것도 출처의 항목 구분을 흐릴 수 있습니다. 사람을 단지 숫자로만 바라보면 그들이 가진 일상과 가족, 사회에서의 역할을 놓치게 됩니다. 숫자를 보고 질문을 만들 수는 있지만 자료에 없는 답까지 만들어서는 안 됩니다. 그래서 이번 비교는 수량의 차이만 살피고 실제 전쟁이나 병력의 운용을 가정하지 않습니다.",
+      "char_count": 363,
+      "subtitle_ko": "예비 인원은 현역 인원과 다른 항목입니다.\n같은 자료의 예비 인원 추정치는 대한민국이 3,100,000명, 북한이 560,000명입니다.\n숫자가 큰 쪽이 어느 항목에서나 높게 나온 것은 아닙니다.\n나라별 병역 제도와 집계 조건이 서로 다르기 때문입니다.\n예비 인원 수와 실제 복무 인원은 같은 뜻이 아닙니다.\n현역과 예비 인원을 더해 하나의 숫자를 만드는 것도 출처의 항목 구분을 흐릴 수 있습니다.\n사람을 단지 숫자로만 바라보면 그들이 가진 일상과 가족, 사회에서의 역할을 놓치게 됩니다.\n숫자를 보고 질문을 만들 수는 있지만 자료에 없는 답까지 만들어서는 안 됩니다.\n그래서 이번 비교는 수량의 차이만 살피고 실제 전쟁이나 병력의 운용을 가정하지 않습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "삼백십만 명",
+          "narration_ko": "3,100,000명"
+        },
+        {
+          "say": "오십육만 명",
+          "narration_ko": "560,000명"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "scene_id": "S07",
+      "part": "part2",
+      "episode_ref": "4장",
+      "chapter_title_ko": "지상 장비 수량",
+      "scene_title_ko": "지상 장비 수량이라는 항목",
+      "duration_sec": 41,
+      "start_sec": 240,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Parked generic armored museum exhibit in neutral outdoor display, no identifiers or visible weapon mechanisms. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Parked generic armored museum exhibit in neutral outdoor display, no identifiers or visible weapon mechanisms. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s07.png",
+      "image_file": "assets/kr_kp_compare/s07.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "다음은 지상 장비의 대표적인 수량 항목인 전차입니다. 글로벌 파이어파워의 2026년판에서 대한민국의 전차 추정치는 1,831대입니다. 북한은 4,895대입니다. 두 수량을 비교하면 북한의 추정치가 약 2.7배로 제시됩니다. 자료에 나온 전차 수는 공개 정보에 기초한 재고 추정으로 이해해야 합니다. 이 숫자가 크게 나온 쪽의 전차가 모두 같은 시기에 만들어졌다는 뜻은 아닙니다. 화면에 나오는 전시 장비는 실제 두 나라의 장비를 촬영한 것이 아닙니다. 구체적인 무기 제원이나 사용법은 비교 대상에 넣지 않습니다. 오늘의 질문은 이 숫자가 무엇을 알려 주고, 무엇을 알려 주지 않는가 하는 것입니다.",
+      "say": "다음은 지상 장비의 대표적인 수량 항목인 전차입니다. 글로벌 파이어파워의 이천이십육 년판에서 대한민국의 전차 추정치는 천팔백삼십일 대입니다. 북한은 사천팔백구십오 대입니다. 두 수량을 비교하면 북한의 추정치가 약 이 점 칠 배로 제시됩니다. 자료에 나온 전차 수는 공개 정보에 기초한 재고 추정으로 이해해야 합니다. 이 숫자가 크게 나온 쪽의 전차가 모두 같은 시기에 만들어졌다는 뜻은 아닙니다. 화면에 나오는 전시 장비는 실제 두 나라의 장비를 촬영한 것이 아닙니다. 구체적인 무기 제원이나 사용법은 비교 대상에 넣지 않습니다. 오늘의 질문은 이 숫자가 무엇을 알려 주고, 무엇을 알려 주지 않는가 하는 것입니다.",
+      "char_count": 344,
+      "subtitle_ko": "다음은 지상 장비의 대표적인 수량 항목인 전차입니다.\n글로벌 파이어파워의 2026년판에서 대한민국의 전차 추정치는 1,831대입니다.\n북한은 4,895대입니다.\n두 수량을 비교하면 북한의 추정치가 약 2.7배로 제시됩니다.\n자료에 나온 전차 수는 공개 정보에 기초한 재고 추정으로 이해해야 합니다.\n이 숫자가 크게 나온 쪽의 전차가 모두 같은 시기에 만들어졌다는 뜻은 아닙니다.\n화면에 나오는 전시 장비는 실제 두 나라의 장비를 촬영한 것이 아닙니다.\n구체적인 무기 제원이나 사용법은 비교 대상에 넣지 않습니다.\n오늘의 질문은 이 숫자가 무엇을 알려 주고, 무엇을 알려 주지 않는가 하는 것입니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "이천이십육 년판",
+          "narration_ko": "2026년판"
+        },
+        {
+          "say": "천팔백삼십일 대",
+          "narration_ko": "1,831대"
+        },
+        {
+          "say": "사천팔백구십오 대",
+          "narration_ko": "4,895대"
+        },
+        {
+          "say": "이 점 칠 배",
+          "narration_ko": "2.7배"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "scene_id": "S08",
+      "part": "part2",
+      "episode_ref": "4장",
+      "chapter_title_ko": "지상 장비 수량",
+      "scene_title_ko": "숫자와 실제 재고를 구분하다",
+      "duration_sec": 43,
+      "start_sec": 281,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic old armored museum exhibits parked in rows, unmarked, no technical close-ups, benign display. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic old armored museum exhibits parked in rows, unmarked, no technical close-ups, benign display. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s08.png",
+      "image_file": "assets/kr_kp_compare/s08.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "공개 자료의 재고 항목은 일정한 시점에 파악된 수량 또는 추정 수량을 보여 줍니다. 이때 조사 기관마다 장비를 포함하는 기준이 다를 수 있습니다. 어떤 숫자를 보고 실제 모든 장비의 상태가 확인되었다고 생각하면 안 됩니다. 앞서 제시된 앱에서는 대한민국 전차 수가 2,236대였지만 원문에서 다시 확인한 값은 1,831대였습니다. 북한의 값은 이전 자료와 같았습니다. 이러한 차이를 발견하면 우선 원래 자료의 조사 연도와 항목을 확인하고 같은 표를 사용해 비교하는 편이 좋습니다. 두 표 사이의 차이가 실제로 어떤 이유에서 생겼는지는 추가 조사 없이는 단정할 수 없습니다. 정보가 바뀌거나 분류가 달라졌을 가능성을 열어 두어야 합니다.",
+      "say": "공개 자료의 재고 항목은 일정한 시점에 파악된 수량 또는 추정 수량을 보여 줍니다. 이때 조사 기관마다 장비를 포함하는 기준이 다를 수 있습니다. 어떤 숫자를 보고 실제 모든 장비의 상태가 확인되었다고 생각하면 안 됩니다. 앞서 제시된 앱에서는 대한민국 전차 수가 이천이백삼십육 대였지만 원문에서 다시 확인한 값은 천팔백삼십일 대였습니다. 북한의 값은 이전 자료와 같았습니다. 이러한 차이를 발견하면 우선 원래 자료의 조사 연도와 항목을 확인하고 같은 표를 사용해 비교하는 편이 좋습니다. 두 표 사이의 차이가 실제로 어떤 이유에서 생겼는지는 추가 조사 없이는 단정할 수 없습니다. 정보가 바뀌거나 분류가 달라졌을 가능성을 열어 두어야 합니다.",
+      "char_count": 360,
+      "subtitle_ko": "공개 자료의 재고 항목은 일정한 시점에 파악된 수량 또는 추정 수량을 보여 줍니다.\n이때 조사 기관마다 장비를 포함하는 기준이 다를 수 있습니다.\n어떤 숫자를 보고 실제 모든 장비의 상태가 확인되었다고 생각하면 안 됩니다.\n앞서 제시된 앱에서는 대한민국 전차 수가 2,236대였지만 원문에서 다시 확인한 값은 1,831대였습니다.\n북한의 값은 이전 자료와 같았습니다.\n이러한 차이를 발견하면 우선 원래 자료의 조사 연도와 항목을 확인하고 같은 표를 사용해 비교하는 편이 좋습니다.\n두 표 사이의 차이가 실제로 어떤 이유에서 생겼는지는 추가 조사 없이는 단정할 수 없습니다.\n정보가 바뀌거나 분류가 달라졌을 가능성을 열어 두어야 합니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "이천이백삼십육 대",
+          "narration_ko": "2,236대"
+        },
+        {
+          "say": "천팔백삼십일 대",
+          "narration_ko": "1,831대"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "scene_id": "S09",
+      "part": "part2",
+      "episode_ref": "4장",
+      "chapter_title_ko": "지상 장비 수량",
+      "scene_title_ko": "숫자가 설명하는 범위",
+      "duration_sec": 44,
+      "start_sec": 324,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Abstract silhouette comparison chart, neutral geometric exhibit outlines, no text or numbers. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Abstract silhouette comparison chart, neutral geometric exhibit outlines, no text or numbers. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s09.png",
+      "image_file": "assets/kr_kp_compare/s09.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "지상 장비를 비교한다고 해서 모든 정보가 하나의 수량으로 정리되는 것은 아닙니다. 전차는 여러 종류의 지상 장비를 대표하는 단일 항목입니다. 다른 항목은 다른 집계 기준을 가질 수 있습니다. 이번 자료의 범위를 벗어나 확인하지 못한 장갑차나 그 외 장비 수량을 새로 만들지 않겠습니다. 값이 없다는 표시는 수량이 영이라는 뜻이 아닙니다. 무엇을 모르는지 분명히 표시하는 것이 자료를 정직하게 사용하는 방법입니다. 같은 전차 항목에서도 여러 자료가 서로 다른 값을 제시할 수 있습니다. 그래서 한쪽의 숫자를 다른 쪽의 다른 연도 숫자와 섞지 않고 동일한 공개 표를 기준으로 비교합니다. 여기에서는 구체적인 장비의 기능, 성능이나 실제 상황에서의 쓰임을 평가하지 않습니다.",
+      "say": "지상 장비를 비교한다고 해서 모든 정보가 하나의 수량으로 정리되는 것은 아닙니다. 전차는 여러 종류의 지상 장비를 대표하는 단일 항목입니다. 다른 항목은 다른 집계 기준을 가질 수 있습니다. 이번 자료의 범위를 벗어나 확인하지 못한 장갑차나 그 외 장비 수량을 새로 만들지 않겠습니다. 값이 없다는 표시는 수량이 영이라는 뜻이 아닙니다. 무엇을 모르는지 분명히 표시하는 것이 자료를 정직하게 사용하는 방법입니다. 같은 전차 항목에서도 여러 자료가 서로 다른 값을 제시할 수 있습니다. 그래서 한쪽의 숫자를 다른 쪽의 다른 연도 숫자와 섞지 않고 동일한 공개 표를 기준으로 비교합니다. 여기에서는 구체적인 장비의 기능, 성능이나 실제 상황에서의 쓰임을 평가하지 않습니다.",
+      "char_count": 374,
+      "subtitle_ko": "지상 장비를 비교한다고 해서 모든 정보가 하나의 수량으로 정리되는 것은 아닙니다.\n전차는 여러 종류의 지상 장비를 대표하는 단일 항목입니다.\n다른 항목은 다른 집계 기준을 가질 수 있습니다.\n이번 자료의 범위를 벗어나 확인하지 못한 장갑차나 그 외 장비 수량을 새로 만들지 않겠습니다.\n값이 없다는 표시는 수량이 영이라는 뜻이 아닙니다.\n무엇을 모르는지 분명히 표시하는 것이 자료를 정직하게 사용하는 방법입니다.\n같은 전차 항목에서도 여러 자료가 서로 다른 값을 제시할 수 있습니다.\n그래서 한쪽의 숫자를 다른 쪽의 다른 연도 숫자와 섞지 않고 동일한 공개 표를 기준으로 비교합니다.\n여기에서는 구체적인 장비의 기능, 성능이나 실제 상황에서의 쓰임을 평가하지 않습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": []
+    },
+    {
+      "id": "S10",
+      "scene_id": "S10",
+      "part": "part2",
+      "episode_ref": "5장",
+      "chapter_title_ko": "항공기 수량과 분류",
+      "scene_title_ko": "하늘의 장비 분류와 수량",
+      "duration_sec": 45,
+      "start_sec": 368,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic parked aircraft at a museum exhibition, no weapons, insignia, identifiers or readable labels. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic parked aircraft at a museum exhibition, no weapons, insignia, identifiers or readable labels. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s10.png",
+      "image_file": "assets/kr_kp_compare/s10.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "항공기 역시 공개 자료의 분류부터 확인해야 합니다. 글로벌 파이어파워의 전체 항공기 추정치는 대한민국 1,540대, 북한 837대입니다. 전투기 항목의 수치는 대한민국 242대, 북한 341대입니다. 전체 항공기와 전투기는 같은 항목이 아닙니다. 그래서 전체 항공기 수만 보고 전투기만의 수를 알 수는 없습니다. 또한 이 숫자는 장비의 개별 상태가 확인된 목록이라는 뜻이 아닙니다. 자료를 읽을 때에는 어떤 장비를 합쳐 계산했는지, 서로 같은 분류 기준을 사용했는지 살펴야 합니다. 기종이나 특정 장비의 자세한 성능은 이번 수량 비교의 범위에 포함하지 않습니다. 화면의 비행기는 설명을 돕는 가상의 정적인 전시 이미지이며 실제 장비의 모습을 재현하지 않습니다.",
+      "say": "항공기 역시 공개 자료의 분류부터 확인해야 합니다. 글로벌 파이어파워의 전체 항공기 추정치는 대한민국 천오백사십 대, 북한 팔백삼십칠 대입니다. 전투기 항목의 수치는 대한민국 이백사십이 대, 북한 삼백사십일 대입니다. 전체 항공기와 전투기는 같은 항목이 아닙니다. 그래서 전체 항공기 수만 보고 전투기만의 수를 알 수는 없습니다. 또한 이 숫자는 장비의 개별 상태가 확인된 목록이라는 뜻이 아닙니다. 자료를 읽을 때에는 어떤 장비를 합쳐 계산했는지, 서로 같은 분류 기준을 사용했는지 살펴야 합니다. 기종이나 특정 장비의 자세한 성능은 이번 수량 비교의 범위에 포함하지 않습니다. 화면의 비행기는 설명을 돕는 가상의 정적인 전시 이미지이며 실제 장비의 모습을 재현하지 않습니다.",
+      "char_count": 379,
+      "subtitle_ko": "항공기 역시 공개 자료의 분류부터 확인해야 합니다.\n글로벌 파이어파워의 전체 항공기 추정치는 대한민국 1,540대, 북한 837대입니다.\n전투기 항목의 수치는 대한민국 242대, 북한 341대입니다.\n전체 항공기와 전투기는 같은 항목이 아닙니다.\n그래서 전체 항공기 수만 보고 전투기만의 수를 알 수는 없습니다.\n또한 이 숫자는 장비의 개별 상태가 확인된 목록이라는 뜻이 아닙니다.\n자료를 읽을 때에는 어떤 장비를 합쳐 계산했는지, 서로 같은 분류 기준을 사용했는지 살펴야 합니다.\n기종이나 특정 장비의 자세한 성능은 이번 수량 비교의 범위에 포함하지 않습니다.\n화면의 비행기는 설명을 돕는 가상의 정적인 전시 이미지이며 실제 장비의 모습을 재현하지 않습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "천오백사십 대",
+          "narration_ko": "1,540대"
+        },
+        {
+          "say": "팔백삼십칠 대",
+          "narration_ko": "837대"
+        },
+        {
+          "say": "이백사십이 대",
+          "narration_ko": "242대"
+        },
+        {
+          "say": "삼백사십일 대",
+          "narration_ko": "341대"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "scene_id": "S11",
+      "part": "part2",
+      "episode_ref": "5장",
+      "chapter_title_ko": "항공기 수량과 분류",
+      "scene_title_ko": "항공기 숫자가 다르게 나타나는 이유",
+      "duration_sec": 43,
+      "start_sec": 413,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic hangar museum exhibit worker looking at stationary aircraft silhouettes, no insignia or readable markings. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic hangar museum exhibit worker looking at stationary aircraft silhouettes, no insignia or readable markings. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s11.png",
+      "image_file": "assets/kr_kp_compare/s11.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "기존 앱에는 대한민국의 전투기가 400대라고 되어 있었습니다. 현재 확인한 글로벌 파이어파워 국가별 표의 전투기 항목은 242대입니다. 북한의 전투기 항목은 이전 앱과 같은 341대입니다. 서로 다른 자료를 섞어 비교하면 순서가 달라져 보일 수 있습니다. 따라서 이번 대본에는 확인 시점의 원문과 일치하는 수치를 사용했습니다. 숫자가 달라졌다는 사실만으로 그 기간에 장비가 늘거나 줄었다고 단정할 수는 없습니다. 어느 자료가 어떤 항공기를 포함했는지 확인해야 실제로 변화를 조사할 수 있습니다. 수량 표만으로는 그런 판단을 할 수 없으므로 이번 영상에서는 확인한 항목을 그대로 보여 줍니다. 같은 방식으로 바다의 수량을 살펴보겠습니다.",
+      "say": "기존 앱에는 대한민국의 전투기가 사백 대라고 되어 있었습니다. 현재 확인한 글로벌 파이어파워 국가별 표의 전투기 항목은 이백사십이 대입니다. 북한의 전투기 항목은 이전 앱과 같은 삼백사십일 대입니다. 서로 다른 자료를 섞어 비교하면 순서가 달라져 보일 수 있습니다. 따라서 이번 대본에는 확인 시점의 원문과 일치하는 수치를 사용했습니다. 숫자가 달라졌다는 사실만으로 그 기간에 장비가 늘거나 줄었다고 단정할 수는 없습니다. 어느 자료가 어떤 항공기를 포함했는지 확인해야 실제로 변화를 조사할 수 있습니다. 수량 표만으로는 그런 판단을 할 수 없으므로 이번 영상에서는 확인한 항목을 그대로 보여 줍니다. 같은 방식으로 바다의 수량을 살펴보겠습니다.",
+      "char_count": 361,
+      "subtitle_ko": "기존 앱에는 대한민국의 전투기가 400대라고 되어 있었습니다.\n현재 확인한 글로벌 파이어파워 국가별 표의 전투기 항목은 242대입니다.\n북한의 전투기 항목은 이전 앱과 같은 341대입니다.\n서로 다른 자료를 섞어 비교하면 순서가 달라져 보일 수 있습니다.\n따라서 이번 대본에는 확인 시점의 원문과 일치하는 수치를 사용했습니다.\n숫자가 달라졌다는 사실만으로 그 기간에 장비가 늘거나 줄었다고 단정할 수는 없습니다.\n어느 자료가 어떤 항공기를 포함했는지 확인해야 실제로 변화를 조사할 수 있습니다.\n수량 표만으로는 그런 판단을 할 수 없으므로 이번 영상에서는 확인한 항목을 그대로 보여 줍니다.\n같은 방식으로 바다의 수량을 살펴보겠습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "사백 대",
+          "narration_ko": "400대"
+        },
+        {
+          "say": "이백사십이 대",
+          "narration_ko": "242대"
+        },
+        {
+          "say": "삼백사십일 대",
+          "narration_ko": "341대"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "scene_id": "S12",
+      "part": "part2",
+      "episode_ref": "6장",
+      "chapter_title_ko": "해군의 함정 수량",
+      "scene_title_ko": "바다의 수량과 서로 다른 범주",
+      "duration_sec": 43,
+      "start_sec": 456,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Stationary generic naval museum exhibit vessels at a calm harbor, no weapons, flags, insignia or real locations. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Stationary generic naval museum exhibit vessels at a calm harbor, no weapons, flags, insignia or real locations. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s12.png",
+      "image_file": "assets/kr_kp_compare/s12.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "해군 자료에서는 함정 전체 수량과 여러 함정 종류를 따로 집계합니다. 글로벌 파이어파워 표에 나타난 함정 총계는 대한민국 215척, 북한 332척입니다. 여기에는 여러 종류의 함정이 포함될 수 있습니다. 북한의 전체 수량이 더 많이 표시되지만 각 함정이 같은 종류라는 뜻은 아닙니다. 예를 들어 구축함과 호위함이라는 별도 범주의 수를 더하면 대한민국 32척, 북한 4척으로 나타납니다. 이 값은 별도 범주를 단순히 더한 것입니다. 함정 전체 수량과 개별 범주의 순서가 서로 다릅니다. 숫자가 많거나 적다는 사실을 각 함정의 성능이나 임무에 바로 연결하지 않습니다. 공개 자료에서 나타나는 여러 항목을 구분하여 기록하는 데 의미가 있습니다.",
+      "say": "해군 자료에서는 함정 전체 수량과 여러 함정 종류를 따로 집계합니다. 글로벌 파이어파워 표에 나타난 함정 총계는 대한민국 이백십오 척, 북한 삼백삼십이 척입니다. 여기에는 여러 종류의 함정이 포함될 수 있습니다. 북한의 전체 수량이 더 많이 표시되지만 각 함정이 같은 종류라는 뜻은 아닙니다. 예를 들어 구축함과 호위함이라는 별도 범주의 수를 더하면 대한민국 삼십이 척, 북한 네 척으로 나타납니다. 이 값은 별도 범주를 단순히 더한 것입니다. 함정 전체 수량과 개별 범주의 순서가 서로 다릅니다. 숫자가 많거나 적다는 사실을 각 함정의 성능이나 임무에 바로 연결하지 않습니다. 공개 자료에서 나타나는 여러 항목을 구분하여 기록하는 데 의미가 있습니다.",
+      "char_count": 365,
+      "subtitle_ko": "해군 자료에서는 함정 전체 수량과 여러 함정 종류를 따로 집계합니다.\n글로벌 파이어파워 표에 나타난 함정 총계는 대한민국 215척, 북한 332척입니다.\n여기에는 여러 종류의 함정이 포함될 수 있습니다.\n북한의 전체 수량이 더 많이 표시되지만 각 함정이 같은 종류라는 뜻은 아닙니다.\n예를 들어 구축함과 호위함이라는 별도 범주의 수를 더하면 대한민국 32척, 북한 4척으로 나타납니다.\n이 값은 별도 범주를 단순히 더한 것입니다.\n함정 전체 수량과 개별 범주의 순서가 서로 다릅니다.\n숫자가 많거나 적다는 사실을 각 함정의 성능이나 임무에 바로 연결하지 않습니다.\n공개 자료에서 나타나는 여러 항목을 구분하여 기록하는 데 의미가 있습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "이백십오 척",
+          "narration_ko": "215척"
+        },
+        {
+          "say": "삼백삼십이 척",
+          "narration_ko": "332척"
+        },
+        {
+          "say": "삼십이 척",
+          "narration_ko": "32척"
+        },
+        {
+          "say": "네 척",
+          "narration_ko": "4척"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "scene_id": "S13",
+      "part": "part2",
+      "episode_ref": "6장",
+      "chapter_title_ko": "해군의 함정 수량",
+      "scene_title_ko": "잠수함과 전체 함정 집계를 구분하기",
+      "duration_sec": 45,
+      "start_sec": 499,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Distant generic small and large stationary transport ship silhouettes on a peaceful sea, no identifying features. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Distant generic small and large stationary transport ship silhouettes on a peaceful sea, no identifying features. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s13.png",
+      "image_file": "assets/kr_kp_compare/s13.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "같은 자료의 잠수함 수량은 대한민국 22척, 북한 24척으로 제시됩니다. 이것도 공개 추정치입니다. 화면 속의 가상 함정은 크기나 외형이 서로 다르게 보일 수 있습니다. 하지만 사진이나 그림만 보고 실제 장비의 수량을 셀 수는 없습니다. 기존 앱의 대한민국 전체 함정 수는 227척으로 적혀 있었고, 구축함과 호위함 합계는 24척으로 적혀 있었습니다. 현재 원문 값은 각각 215척과 32척입니다. 어느 한 시점의 장비 수량을 정확한 현재 실측값인 것처럼 제시하지 않기 위해 조사 출처를 함께 적었습니다. 숫자의 뜻과 분류를 이해하면 서로 다른 표에서 생기는 혼란도 줄일 수 있습니다. 이런 구분이 필요한 이유는 평화와 안전을 논의할 때에도 마찬가지입니다.",
+      "say": "같은 자료의 잠수함 수량은 대한민국 스물두 척, 북한 스물네 척으로 제시됩니다. 이것도 공개 추정치입니다. 화면 속의 가상 함정은 크기나 외형이 서로 다르게 보일 수 있습니다. 하지만 사진이나 그림만 보고 실제 장비의 수량을 셀 수는 없습니다. 기존 앱의 대한민국 전체 함정 수는 이백이십칠 척으로 적혀 있었고, 구축함과 호위함 합계는 스물네 척으로 적혀 있었습니다. 현재 원문 값은 각각 이백십오 척과 삼십이 척입니다. 어느 한 시점의 장비 수량을 정확한 현재 실측값인 것처럼 제시하지 않기 위해 조사 출처를 함께 적었습니다. 숫자의 뜻과 분류를 이해하면 서로 다른 표에서 생기는 혼란도 줄일 수 있습니다. 이런 구분이 필요한 이유는 평화와 안전을 논의할 때에도 마찬가지입니다.",
+      "char_count": 380,
+      "subtitle_ko": "같은 자료의 잠수함 수량은 대한민국 22척, 북한 24척으로 제시됩니다.\n이것도 공개 추정치입니다.\n화면 속의 가상 함정은 크기나 외형이 서로 다르게 보일 수 있습니다.\n하지만 사진이나 그림만 보고 실제 장비의 수량을 셀 수는 없습니다.\n기존 앱의 대한민국 전체 함정 수는 227척으로 적혀 있었고, 구축함과 호위함 합계는 24척으로 적혀 있었습니다.\n현재 원문 값은 각각 215척과 32척입니다.\n어느 한 시점의 장비 수량을 정확한 현재 실측값인 것처럼 제시하지 않기 위해 조사 출처를 함께 적었습니다.\n숫자의 뜻과 분류를 이해하면 서로 다른 표에서 생기는 혼란도 줄일 수 있습니다.\n이런 구분이 필요한 이유는 평화와 안전을 논의할 때에도 마찬가지입니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치).",
+      "notation_map": [
+        {
+          "say": "스물두 척",
+          "narration_ko": "22척"
+        },
+        {
+          "say": "스물네 척",
+          "narration_ko": "24척"
+        },
+        {
+          "say": "이백이십칠 척",
+          "narration_ko": "227척"
+        },
+        {
+          "say": "스물네 척",
+          "narration_ko": "24척"
+        },
+        {
+          "say": "이백십오 척",
+          "narration_ko": "215척"
+        },
+        {
+          "say": "삼십이 척",
+          "narration_ko": "32척"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "scene_id": "S14",
+      "part": "part2",
+      "episode_ref": "7장",
+      "chapter_title_ko": "전략적 위험과 평화",
+      "scene_title_ko": "안보를 숫자만으로 판단할 수 없는 이유",
+      "duration_sec": 42,
+      "start_sec": 544,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Neutral diplomatic conference room with anonymous adults seen from behind, plain notebooks, no real organization emblems. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Neutral diplomatic conference room with anonymous adults seen from behind, plain notebooks, no real organization emblems. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s14.png",
+      "image_file": "assets/kr_kp_compare/s14.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "나라의 안전에 관한 이야기는 장비 수량에서 끝나지 않습니다. 공개된 비교 표에는 모든 위험을 같은 방식으로 담을 수 없기 때문입니다. 안보에는 사람들의 일상과 경제, 여러 나라 사이의 관계가 함께 연결되어 있습니다. 위험을 줄이는 방법을 논의할 때에는 서로의 말을 듣고 사실을 확인하는 과정도 중요합니다. 그러나 장비 수량만을 가지고 실제 전쟁 상황을 상상하거나 어느 나라가 이길 것이라고 단정하는 것은 자료의 범위를 넘어섭니다. 이 영상에서는 특정 무기의 자세한 제원이나 사용 방식, 전쟁에서의 대응 방법을 제시하지 않습니다. 대신 공개 정보를 정확히 읽는 방법과 사람들이 안전하게 일상을 지킬 수 있는 환경에 관심을 둡니다.",
+      "say": "나라의 안전에 관한 이야기는 장비 수량에서 끝나지 않습니다. 공개된 비교 표에는 모든 위험을 같은 방식으로 담을 수 없기 때문입니다. 안보에는 사람들의 일상과 경제, 여러 나라 사이의 관계가 함께 연결되어 있습니다. 위험을 줄이는 방법을 논의할 때에는 서로의 말을 듣고 사실을 확인하는 과정도 중요합니다. 그러나 장비 수량만을 가지고 실제 전쟁 상황을 상상하거나 어느 나라가 이길 것이라고 단정하는 것은 자료의 범위를 넘어섭니다. 이 영상에서는 특정 무기의 자세한 제원이나 사용 방식, 전쟁에서의 대응 방법을 제시하지 않습니다. 대신 공개 정보를 정확히 읽는 방법과 사람들이 안전하게 일상을 지킬 수 있는 환경에 관심을 둡니다.",
+      "char_count": 351,
+      "subtitle_ko": "나라의 안전에 관한 이야기는 장비 수량에서 끝나지 않습니다.\n공개된 비교 표에는 모든 위험을 같은 방식으로 담을 수 없기 때문입니다.\n안보에는 사람들의 일상과 경제, 여러 나라 사이의 관계가 함께 연결되어 있습니다.\n위험을 줄이는 방법을 논의할 때에는 서로의 말을 듣고 사실을 확인하는 과정도 중요합니다.\n그러나 장비 수량만을 가지고 실제 전쟁 상황을 상상하거나 어느 나라가 이길 것이라고 단정하는 것은 자료의 범위를 넘어섭니다.\n이 영상에서는 특정 무기의 자세한 제원이나 사용 방식, 전쟁에서의 대응 방법을 제시하지 않습니다.\n대신 공개 정보를 정확히 읽는 방법과 사람들이 안전하게 일상을 지킬 수 있는 환경에 관심을 둡니다.",
+      "source_note_ko": "군비 통제·외교에 관한 일반 교육적 해설. 수치·특정 무기 제원 없음.",
+      "notation_map": []
+    },
+    {
+      "id": "S15",
+      "scene_id": "S15",
+      "part": "part2",
+      "episode_ref": "7장",
+      "chapter_title_ko": "전략적 위험과 평화",
+      "scene_title_ko": "전략적 위험과 평화에 관한 대화",
+      "duration_sec": 47,
+      "start_sec": 586,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Abstract planet and distant peaceful satellite-like light with soft geometric outlines, no weapons or diagrams. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Abstract planet and distant peaceful satellite-like light with soft geometric outlines, no weapons or diagrams. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s15.png",
+      "image_file": "assets/kr_kp_compare/s15.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "전략적 위험은 단순한 순위표의 값으로 모두 설명되지 않습니다. 특히 핵무기와 관련된 국제적인 우려는 사람들의 안전과 평화에 관한 매우 중요한 문제입니다. 이런 주제에서 공개 수치나 추정치만으로 어느 정도의 위험이 실제로 발생할지 예측할 수는 없습니다. 국제 사회에서는 군비 통제와 위험 감소, 외교적인 대화를 통해 우발적인 충돌을 줄이려는 논의가 이어져 왔습니다. 서로의 의도를 잘못 이해하거나 확인되지 않은 정보를 사실로 받아들이면 불안이 커질 수 있습니다. 그래서 확인된 사실과 추정, 아직 모르는 내용을 구분해야 합니다. 이번에는 특정 무기의 제원이나 성능 비교를 하지 않고 군사력이라는 말에 포함되지 않는 안전의 요소를 살펴보았습니다. 분쟁이 발생하지 않도록 평화로운 방법을 찾는 것이 무엇보다 중요합니다.",
+      "say": "전략적 위험은 단순한 순위표의 값으로 모두 설명되지 않습니다. 특히 핵무기와 관련된 국제적인 우려는 사람들의 안전과 평화에 관한 매우 중요한 문제입니다. 이런 주제에서 공개 수치나 추정치만으로 어느 정도의 위험이 실제로 발생할지 예측할 수는 없습니다. 국제 사회에서는 군비 통제와 위험 감소, 외교적인 대화를 통해 우발적인 충돌을 줄이려는 논의가 이어져 왔습니다. 서로의 의도를 잘못 이해하거나 확인되지 않은 정보를 사실로 받아들이면 불안이 커질 수 있습니다. 그래서 확인된 사실과 추정, 아직 모르는 내용을 구분해야 합니다. 이번에는 특정 무기의 제원이나 성능 비교를 하지 않고 군사력이라는 말에 포함되지 않는 안전의 요소를 살펴보았습니다. 분쟁이 발생하지 않도록 평화로운 방법을 찾는 것이 무엇보다 중요합니다.",
+      "char_count": 399,
+      "subtitle_ko": "전략적 위험은 단순한 순위표의 값으로 모두 설명되지 않습니다.\n특히 핵무기와 관련된 국제적인 우려는 사람들의 안전과 평화에 관한 매우 중요한 문제입니다.\n이런 주제에서 공개 수치나 추정치만으로 어느 정도의 위험이 실제로 발생할지 예측할 수는 없습니다.\n국제 사회에서는 군비 통제와 위험 감소, 외교적인 대화를 통해 우발적인 충돌을 줄이려는 논의가 이어져 왔습니다.\n서로의 의도를 잘못 이해하거나 확인되지 않은 정보를 사실로 받아들이면 불안이 커질 수 있습니다.\n그래서 확인된 사실과 추정, 아직 모르는 내용을 구분해야 합니다.\n이번에는 특정 무기의 제원이나 성능 비교를 하지 않고 군사력이라는 말에 포함되지 않는 안전의 요소를 살펴보았습니다.\n분쟁이 발생하지 않도록 평화로운 방법을 찾는 것이 무엇보다 중요합니다.",
+      "source_note_ko": "군비 통제·외교에 관한 일반 교육적 해설. 수치·특정 무기 제원 없음.",
+      "notation_map": []
+    },
+    {
+      "id": "S16",
+      "scene_id": "S16",
+      "part": "part2",
+      "episode_ref": "8장",
+      "chapter_title_ko": "종합 평가와 자료 읽기",
+      "scene_title_ko": "다시 읽는 세계 순위",
+      "duration_sec": 44,
+      "start_sec": 633,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Balanced abstract chart made from neutral geometric elements, no visible numbers or text. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Balanced abstract chart made from neutral geometric elements, no visible numbers or text. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s16.png",
+      "image_file": "assets/kr_kp_compare/s16.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "처음에 본 글로벌 파이어파워 순위로 돌아가 보겠습니다. 대한민국은 5위, 북한은 31위입니다. 이 민간 기관의 PwrIndx 값은 대한민국이 0.1642, 북한이 0.5933입니다. 이 지수는 그 기관의 계산 방식에서는 값이 낮을수록 순위가 높게 나오는 숫자입니다. 중요한 것은 이 숫자가 실제 전쟁에서 이길 확률이나 승리의 크기를 나타내지 않는다는 점입니다. 두 지수를 나누어 힘이 몇 배라고 계산하는 것도 올바른 해석이 아닙니다. 여러 항목을 묶어 만든 민간 비교 지수라는 점을 기억해야 합니다. 국방 예산, 인원, 지상 장비, 항공기, 함정의 추정 순서가 서로 다른 것처럼 전체 순위 또한 단순한 합계 이상의 분류와 계산 방식이 들어간 결과입니다.",
+      "say": "처음에 본 글로벌 파이어파워 순위로 돌아가 보겠습니다. 대한민국은 오위, 북한은 삼십일위입니다. 이 민간 기관의 파워인덱스 값은 대한민국이 영 점 일육사이, 북한이 영 점 오구삼삼입니다. 이 지수는 그 기관의 계산 방식에서는 값이 낮을수록 순위가 높게 나오는 숫자입니다. 중요한 것은 이 숫자가 실제 전쟁에서 이길 확률이나 승리의 크기를 나타내지 않는다는 점입니다. 두 지수를 나누어 힘이 몇 배라고 계산하는 것도 올바른 해석이 아닙니다. 여러 항목을 묶어 만든 민간 비교 지수라는 점을 기억해야 합니다. 국방 예산, 인원, 지상 장비, 항공기, 함정의 추정 순서가 서로 다른 것처럼 전체 순위 또한 단순한 합계 이상의 분류와 계산 방식이 들어간 결과입니다.",
+      "char_count": 368,
+      "subtitle_ko": "처음에 본 글로벌 파이어파워 순위로 돌아가 보겠습니다.\n대한민국은 5위, 북한은 31위입니다.\n이 민간 기관의 PwrIndx 값은 대한민국이 0.1642, 북한이 0.5933입니다.\n이 지수는 그 기관의 계산 방식에서는 값이 낮을수록 순위가 높게 나오는 숫자입니다.\n중요한 것은 이 숫자가 실제 전쟁에서 이길 확률이나 승리의 크기를 나타내지 않는다는 점입니다.\n두 지수를 나누어 힘이 몇 배라고 계산하는 것도 올바른 해석이 아닙니다.\n여러 항목을 묶어 만든 민간 비교 지수라는 점을 기억해야 합니다.\n국방 예산, 인원, 지상 장비, 항공기, 함정의 추정 순서가 서로 다른 것처럼 전체 순위 또한 단순한 합계 이상의 분류와 계산 방식이 들어간 결과입니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료.",
+      "notation_map": [
+        {
+          "say": "오위",
+          "narration_ko": "5위"
+        },
+        {
+          "say": "삼십일위",
+          "narration_ko": "31위"
+        },
+        {
+          "say": "파워인덱스",
+          "narration_ko": "PwrIndx"
+        },
+        {
+          "say": "영 점 일육사이",
+          "narration_ko": "0.1642"
+        },
+        {
+          "say": "영 점 오구삼삼",
+          "narration_ko": "0.5933"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "scene_id": "S17",
+      "part": "part2",
+      "episode_ref": "8장",
+      "chapter_title_ko": "종합 평가와 자료 읽기",
+      "scene_title_ko": "자료를 고를 때 필요한 질문",
+      "duration_sec": 50,
+      "start_sec": 677,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Bookshelf and anonymous research analysts consulting charts, no legible values, calm educational documentary style. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Bookshelf and anonymous research analysts consulting charts, no legible values, calm educational documentary style. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s17.png",
+      "image_file": "assets/kr_kp_compare/s17.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "공개 자료를 읽을 때에는 기관의 이름과 조사 연도, 조사 대상, 집계 방법을 먼저 확인하면 도움이 됩니다. 각 항목이 실제 지출인지 예산인지, 전체 수량인지 일부 종류인지도 구분해야 합니다. 공개되지 않은 정보에 대해서는 추정치라고 표시하고, 자료에 없는 값은 모른다고 말해야 합니다. 이번 영상에서 같은 날짜에 글로벌 파이어파워의 두 나라 자료를 우선 확인한 이유도 비교 조건을 맞추기 위해서였습니다. 시프리 자료는 군사비 지출이라는 다른 항목을 설명하는 데만 사용했습니다. 이런 자료는 앞으로 수정될 수 있으므로 어느 시점의 표인지 기록해 두는 것이 좋습니다. 단순히 자신이 예상한 결과와 같은 숫자만 골라내면 전체 내용을 공정하게 볼 수 없습니다. 자료를 비교하는 목표는 숫자로 이야기의 결말을 정하는 것이 아니라 사실을 이해하는 것입니다.",
+      "say": "공개 자료를 읽을 때에는 기관의 이름과 조사 연도, 조사 대상, 집계 방법을 먼저 확인하면 도움이 됩니다. 각 항목이 실제 지출인지 예산인지, 전체 수량인지 일부 종류인지도 구분해야 합니다. 공개되지 않은 정보에 대해서는 추정치라고 표시하고, 자료에 없는 값은 모른다고 말해야 합니다. 이번 영상에서 같은 날짜에 글로벌 파이어파워의 두 나라 자료를 우선 확인한 이유도 비교 조건을 맞추기 위해서였습니다. 시프리 자료는 군사비 지출이라는 다른 항목을 설명하는 데만 사용했습니다. 이런 자료는 앞으로 수정될 수 있으므로 어느 시점의 표인지 기록해 두는 것이 좋습니다. 단순히 자신이 예상한 결과와 같은 숫자만 골라내면 전체 내용을 공정하게 볼 수 없습니다. 자료를 비교하는 목표는 숫자로 이야기의 결말을 정하는 것이 아니라 사실을 이해하는 것입니다.",
+      "char_count": 417,
+      "subtitle_ko": "공개 자료를 읽을 때에는 기관의 이름과 조사 연도, 조사 대상, 집계 방법을 먼저 확인하면 도움이 됩니다.\n각 항목이 실제 지출인지 예산인지, 전체 수량인지 일부 종류인지도 구분해야 합니다.\n공개되지 않은 정보에 대해서는 추정치라고 표시하고, 자료에 없는 값은 모른다고 말해야 합니다.\n이번 영상에서 같은 날짜에 글로벌 파이어파워의 두 나라 자료를 우선 확인한 이유도 비교 조건을 맞추기 위해서였습니다.\n시프리 자료는 군사비 지출이라는 다른 항목을 설명하는 데만 사용했습니다.\n이런 자료는 앞으로 수정될 수 있으므로 어느 시점의 표인지 기록해 두는 것이 좋습니다.\n단순히 자신이 예상한 결과와 같은 숫자만 골라내면 전체 내용을 공정하게 볼 수 없습니다.\n자료를 비교하는 목표는 숫자로 이야기의 결말을 정하는 것이 아니라 사실을 이해하는 것입니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료.",
+      "notation_map": []
+    },
+    {
+      "id": "S18",
+      "scene_id": "S18",
+      "part": "part2",
+      "episode_ref": "8장",
+      "chapter_title_ko": "종합 평가와 자료 읽기",
+      "scene_title_ko": "숫자 너머의 북한 사회",
+      "duration_sec": 49,
+      "start_sec": 727,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Neutral fictional rural landscape with homes and fields, no identifiable landmark, people seen at a distance. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Neutral fictional rural landscape with homes and fields, no identifiable landmark, people seen at a distance. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s18.png",
+      "image_file": "assets/kr_kp_compare/s18.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "군사 통계는 북한이라는 사회의 모든 모습을 보여 주지는 않습니다. 한 나라 안에도 다양한 일상을 살아가는 사람이 있습니다. 군사비나 장비 수량 같은 통계에 나타나지 않는 사람들의 생활이 있습니다. 공개 정보가 부족한 경우에는 더욱 조심해야 합니다. 확인되지 않은 정보가 있다고 해서 그 빈자리를 추측으로 채우면 잘못된 인상이 생길 수 있습니다. 북한의 현역 병력이나 전차 수량과 같은 값은 이 자료에서 추정한 수치라는 점을 잊지 말아야 합니다. 그것이 모든 사람의 생각이나 생활을 알려 주는 것은 아닙니다. 그림 속 풍경도 이해를 돕기 위해 만든 것으로 실제 장소를 보여 주는 자료가 아닙니다. 나라의 이름 아래에 있는 사람들을 함께 생각할 때 숫자를 바라보는 태도도 더 신중해질 수 있습니다. 이 비교는 어느 나라 국민도 비하하지 않습니다.",
+      "say": "군사 통계는 북한이라는 사회의 모든 모습을 보여 주지는 않습니다. 한 나라 안에도 다양한 일상을 살아가는 사람이 있습니다. 군사비나 장비 수량 같은 통계에 나타나지 않는 사람들의 생활이 있습니다. 공개 정보가 부족한 경우에는 더욱 조심해야 합니다. 확인되지 않은 정보가 있다고 해서 그 빈자리를 추측으로 채우면 잘못된 인상이 생길 수 있습니다. 북한의 현역 병력이나 전차 수량과 같은 값은 이 자료에서 추정한 수치라는 점을 잊지 말아야 합니다. 그것이 모든 사람의 생각이나 생활을 알려 주는 것은 아닙니다. 그림 속 풍경도 이해를 돕기 위해 만든 것으로 실제 장소를 보여 주는 자료가 아닙니다. 나라의 이름 아래에 있는 사람들을 함께 생각할 때 숫자를 바라보는 태도도 더 신중해질 수 있습니다. 이 비교는 어느 나라 국민도 비하하지 않습니다.",
+      "char_count": 415,
+      "subtitle_ko": "군사 통계는 북한이라는 사회의 모든 모습을 보여 주지는 않습니다.\n한 나라 안에도 다양한 일상을 살아가는 사람이 있습니다.\n군사비나 장비 수량 같은 통계에 나타나지 않는 사람들의 생활이 있습니다.\n공개 정보가 부족한 경우에는 더욱 조심해야 합니다.\n확인되지 않은 정보가 있다고 해서 그 빈자리를 추측으로 채우면 잘못된 인상이 생길 수 있습니다.\n북한의 현역 병력이나 전차 수량과 같은 값은 이 자료에서 추정한 수치라는 점을 잊지 말아야 합니다.\n그것이 모든 사람의 생각이나 생활을 알려 주는 것은 아닙니다.\n그림 속 풍경도 이해를 돕기 위해 만든 것으로 실제 장소를 보여 주는 자료가 아닙니다.\n나라의 이름 아래에 있는 사람들을 함께 생각할 때 숫자를 바라보는 태도도 더 신중해질 수 있습니다.\n이 비교는 어느 나라 국민도 비하하지 않습니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료.",
+      "notation_map": []
+    },
+    {
+      "id": "S19",
+      "scene_id": "S19",
+      "part": "part2",
+      "episode_ref": "8장",
+      "chapter_title_ko": "종합 평가와 자료 읽기",
+      "scene_title_ko": "숫자 너머의 대한민국 사회",
+      "duration_sec": 49,
+      "start_sec": 776,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic industrial and public civic landscape at daytime, people walking at a distance, no identifiable location. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Generic industrial and public civic landscape at daytime, people walking at a distance, no identifiable location. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s19.png",
+      "image_file": "assets/kr_kp_compare/s19.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "대한민국에 관한 수치 역시 사회 전체를 설명하지는 않습니다. 국방에 쓰이는 예산은 중요한 공개 지표 가운데 하나입니다. 하지만 경제와 교육, 보건, 주거와 같은 사람들의 일상에도 별도의 자료와 정책이 있습니다. 군사력 순위가 높게 표시된다는 이유만으로 그 나라의 안전에 관한 모든 문제가 해결되는 것은 아닙니다. 정확한 공개 정보와 사회적 대화, 국제적인 평화 노력은 숫자 비교와 함께 생각할 요소입니다. 이번 영상에서는 예산의 크기나 장비의 수량을 서로 다른 항목의 비교로 제시했습니다. 어느 방식이 더 좋다고 단순하게 결론을 내리지는 않겠습니다. 통계에 담겨 있지 않은 요소가 많기 때문입니다. 비교 자료가 사람들의 평온한 생활을 지키는 문제를 생각해 보는 계기가 되기를 바랍니다. 두 나라 모두 사람의 안전과 일상은 소중합니다.",
+      "say": "대한민국에 관한 수치 역시 사회 전체를 설명하지는 않습니다. 국방에 쓰이는 예산은 중요한 공개 지표 가운데 하나입니다. 하지만 경제와 교육, 보건, 주거와 같은 사람들의 일상에도 별도의 자료와 정책이 있습니다. 군사력 순위가 높게 표시된다는 이유만으로 그 나라의 안전에 관한 모든 문제가 해결되는 것은 아닙니다. 정확한 공개 정보와 사회적 대화, 국제적인 평화 노력은 숫자 비교와 함께 생각할 요소입니다. 이번 영상에서는 예산의 크기나 장비의 수량을 서로 다른 항목의 비교로 제시했습니다. 어느 방식이 더 좋다고 단순하게 결론을 내리지는 않겠습니다. 통계에 담겨 있지 않은 요소가 많기 때문입니다. 비교 자료가 사람들의 평온한 생활을 지키는 문제를 생각해 보는 계기가 되기를 바랍니다. 두 나라 모두 사람의 안전과 일상은 소중합니다.",
+      "char_count": 410,
+      "subtitle_ko": "대한민국에 관한 수치 역시 사회 전체를 설명하지는 않습니다.\n국방에 쓰이는 예산은 중요한 공개 지표 가운데 하나입니다.\n하지만 경제와 교육, 보건, 주거와 같은 사람들의 일상에도 별도의 자료와 정책이 있습니다.\n군사력 순위가 높게 표시된다는 이유만으로 그 나라의 안전에 관한 모든 문제가 해결되는 것은 아닙니다.\n정확한 공개 정보와 사회적 대화, 국제적인 평화 노력은 숫자 비교와 함께 생각할 요소입니다.\n이번 영상에서는 예산의 크기나 장비의 수량을 서로 다른 항목의 비교로 제시했습니다.\n어느 방식이 더 좋다고 단순하게 결론을 내리지는 않겠습니다.\n통계에 담겨 있지 않은 요소가 많기 때문입니다.\n비교 자료가 사람들의 평온한 생활을 지키는 문제를 생각해 보는 계기가 되기를 바랍니다.\n두 나라 모두 사람의 안전과 일상은 소중합니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료.",
+      "notation_map": []
+    },
+    {
+      "id": "S20",
+      "scene_id": "S20",
+      "part": "ending",
+      "episode_ref": "8장",
+      "chapter_title_ko": "종합 평가와 자료 읽기",
+      "scene_title_ko": "비교의 결론과 평화",
+      "duration_sec": 48,
+      "start_sec": 825,
+      "bgm_mood": "차분한 교육 다큐",
+      "visual_prompt": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Peaceful abstract cinematic sunrise over an invented city horizon, quiet human-scale environment, no landmarks. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "visual_prompt_en": "Photorealistic neutral educational documentary still, widescreen sixteen by nine. Peaceful abstract cinematic sunrise over an invented city horizon, quiet human-scale environment, no landmarks. Entirely illustrative invented scene, no real facilities or landmarks, no identifying uniforms, no readable text, no labels or numbers, no flags, no insignia, no watermark, no logos, no identifiable faces, no injuries, no blood, no bodies, no weapon operating details or technical schematics, no action or deployments. Calm lighting, realistic scale, respectful tone.",
+      "image_path": "assets/kr_kp_compare/s20.png",
+      "image_file": "assets/kr_kp_compare/s20.png",
+      "image_source_ko": "신규 생성",
+      "source_image_path": null,
+      "narration_ko": "오늘은 대한민국과 북한의 공개 비교 자료를 살펴보았습니다. 순위와 예산, 현역과 예비 인원, 전차와 항공기, 함정의 항목별 수치를 비교했습니다. 같은 자료에서도 항목별 숫자의 순서는 다르게 나타났습니다. 그리고 예산과 지출처럼 비슷한 이름의 값도 뜻이 달라질 수 있음을 확인했습니다. 발표 시점이 다른 표를 섞지 않고 추정값과 확인된 항목을 구분하는 일이 중요합니다. 자세한 출처는 영상 설명란에 남겨 두겠습니다. 확인되지 않은 숫자는 나중에 신뢰할 만한 자료를 확인한 뒤에 이야기하는 것이 좋겠습니다. 무엇보다 숫자는 사람이 안전하게 살아가는 일보다 앞설 수 없습니다. 실제 전쟁에서 어느 쪽이 이긴다고 가정하기보다 전쟁이 일어나지 않도록 평화를 지키는 방법을 생각하며 비교를 마칩니다. 시청해 주셔서 감사합니다.",
+      "say": "오늘은 대한민국과 북한의 공개 비교 자료를 살펴보았습니다. 순위와 예산, 현역과 예비 인원, 전차와 항공기, 함정의 항목별 수치를 비교했습니다. 같은 자료에서도 항목별 숫자의 순서는 다르게 나타났습니다. 그리고 예산과 지출처럼 비슷한 이름의 값도 뜻이 달라질 수 있음을 확인했습니다. 발표 시점이 다른 표를 섞지 않고 추정값과 확인된 항목을 구분하는 일이 중요합니다. 자세한 출처는 영상 설명란에 남겨 두겠습니다. 확인되지 않은 숫자는 나중에 신뢰할 만한 자료를 확인한 뒤에 이야기하는 것이 좋겠습니다. 무엇보다 숫자는 사람이 안전하게 살아가는 일보다 앞설 수 없습니다. 실제 전쟁에서 어느 쪽이 이긴다고 가정하기보다 전쟁이 일어나지 않도록 평화를 지키는 방법을 생각하며 비교를 마칩니다. 시청해 주셔서 감사합니다.",
+      "char_count": 400,
+      "subtitle_ko": "오늘은 대한민국과 북한의 공개 비교 자료를 살펴보았습니다.\n순위와 예산, 현역과 예비 인원, 전차와 항공기, 함정의 항목별 수치를 비교했습니다.\n같은 자료에서도 항목별 숫자의 순서는 다르게 나타났습니다.\n그리고 예산과 지출처럼 비슷한 이름의 값도 뜻이 달라질 수 있음을 확인했습니다.\n발표 시점이 다른 표를 섞지 않고 추정값과 확인된 항목을 구분하는 일이 중요합니다.\n자세한 출처는 영상 설명란에 남겨 두겠습니다.\n확인되지 않은 숫자는 나중에 신뢰할 만한 자료를 확인한 뒤에 이야기하는 것이 좋겠습니다.\n무엇보다 숫자는 사람이 안전하게 살아가는 일보다 앞설 수 없습니다.\n실제 전쟁에서 어느 쪽이 이긴다고 가정하기보다 전쟁이 일어나지 않도록 평화를 지키는 방법을 생각하며 비교를 마칩니다.\n시청해 주셔서 감사합니다.",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료.",
+      "notation_map": []
+    }
+  ],
+  "chapter_markers": [
+    {
+      "title_ko": "세계 순위와 자료의 의미",
+      "timestamp": "00:00",
+      "start_sec": 0,
+      "start_scene": "S01",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치)."
+    },
+    {
+      "title_ko": "국방 예산과 경제",
+      "timestamp": "00:36",
+      "start_sec": 36,
+      "start_scene": "S02",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료."
+    },
+    {
+      "title_ko": "현역·예비 인원",
+      "timestamp": "02:37",
+      "start_sec": 157,
+      "start_scene": "S05",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치)."
+    },
+    {
+      "title_ko": "지상 장비 수량",
+      "timestamp": "04:00",
+      "start_sec": 240,
+      "start_scene": "S07",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치)."
+    },
+    {
+      "title_ko": "항공기 수량과 분류",
+      "timestamp": "06:08",
+      "start_sec": 368,
+      "start_scene": "S10",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치)."
+    },
+    {
+      "title_ko": "해군의 함정 수량",
+      "timestamp": "07:36",
+      "start_sec": 456,
+      "start_scene": "S12",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치)."
+    },
+    {
+      "title_ko": "전략적 위험과 평화",
+      "timestamp": "09:04",
+      "start_sec": 544,
+      "start_scene": "S14",
+      "source_note_ko": "군비 통제·외교에 관한 일반 교육적 해설. 수치·특정 무기 제원 없음."
+    },
+    {
+      "title_ko": "종합 평가와 자료 읽기",
+      "timestamp": "10:33",
+      "start_sec": 633,
+      "start_scene": "S16",
+      "source_note_ko": "Global Firepower 2026 대한민국·북한 국가별 원문(민간 비교지수·공개 추정치). SIPRI 2025년 군사비 지출과 방법론. GFP 국방 예산 추정과는 다른 자료."
+    }
+  ]
+}
