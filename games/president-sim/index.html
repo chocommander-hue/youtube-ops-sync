@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#071121">
+<title>대통령 시뮬레이터 세계대전</title>
+<style>
+:root{
+  --bg:#071121; --panel:#101e38; --card:#16284a; --line:rgba(140,175,235,.26);
+  --gold:#ffd23f; --red:#ff5263; --blue:#3d8bfd; --green:#4cd98c; --text:#eef5ff; --muted:#97aed4;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+/* iOS: 모든 누르는 요소가 300ms 지연·더블탭 확대 없이 바로 반응하게 */
+button,.btn,.ghost,.pickBtn,.actBtn,.devBtn,.smBtn{touch-action:manipulation;-ms-touch-action:manipulation;cursor:pointer;
+  -webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--text);
+  font-family:Pretendard,-apple-system,system-ui,sans-serif;overflow:hidden}
+#app{position:fixed;inset:0;display:flex;flex-direction:column}
+.hide{display:none!important}
+h1,h2{font-family:Jua,system-ui,sans-serif;margin:0}
+
+.screen{position:fixed;inset:0;background:rgba(6,12,24,.95);
+  display:flex;align-items:center;justify-content:center;padding:18px;z-index:30;overflow-y:auto;
+  -webkit-overflow-scrolling:touch;touch-action:manipulation}
+.box{width:100%;max-width:440px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.logo{font-family:Jua,system-ui,sans-serif;font-size:28px;color:var(--gold)}
+.logo span{display:block;font-size:15.5px;color:#7cb2ff;margin-top:3px}
+.tag{color:var(--muted);font-size:13px;margin:8px 0 10px;line-height:1.45}
+.btn{width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;text-align:left}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:linear-gradient(135deg,#1f4a8f,#173569);border-color:rgba(124,178,255,.5);text-align:center}
+.btn.ghost{background:transparent;text-align:center}
+.searchBox{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:#0a1529;color:var(--text);font:inherit;font-size:13.5px;margin-bottom:8px}
+.pickGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-height:175px;overflow-y:auto;margin-bottom:12px;padding-right:2px}
+.pickBtn{padding:7px 4px;border-radius:10px;border:1px solid var(--line);background:#0d1a30;color:var(--text);font:inherit;font-size:11.5px;font-weight:700;cursor:pointer;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pickBtn.on{background:#1c478a;border-color:var(--gold);color:var(--gold)}
+
+#hudTop{padding:calc(10px + env(safe-area-inset-top)) 10px 8px;display:flex;gap:5px;align-items:center;flex-wrap:wrap;background:rgba(10,20,38,.96);border-bottom:1px solid var(--line)}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 9px;font-size:12px;font-weight:700}
+.pill b{color:var(--gold);font-family:JetBrains Mono,monospace}
+.smBtn{padding:6px 9px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.smBtn.cheat{border-color:rgba(255,210,63,.55);color:var(--gold);background:rgba(255,210,63,.14)}
+
+#mapWrap{position:relative;flex:1;min-height:0;background:#07152b;overflow:hidden;touch-action:none}
+#mapSvg{width:100%;height:100%;display:block}
+path.cpath{cursor:pointer;transition:fill .15s ease}
+#zoomBtns{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px}
+#zoomBtns button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:rgba(12,24,46,.9);color:var(--text);font-size:18px;font-weight:700;cursor:pointer}
+
+#logBanner{position:absolute;top:8px;left:10px;right:10px;background:rgba(10,20,38,.88);border:1px solid var(--line);
+  border-radius:11px;padding:7px 11px;font-size:12px;color:#d6e8ff;pointer-events:none;text-align:center}
+
+#bottomPanel{background:var(--panel);border-top:1px solid var(--line);padding:10px 12px calc(12px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px}
+#countryInfo{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#cName{font-family:Jua,system-ui,sans-serif;font-size:18px}
+#cMeta{font-size:12px;color:var(--muted)}
+.actRow{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.actBtn{padding:10px 5px;border-radius:11px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;text-align:center}
+.actBtn:disabled{opacity:.35}
+.actBtn.war{background:rgba(255,82,99,.18);border-color:rgba(255,82,99,.55);color:#ff9aa4}
+.actBtn.ally{background:rgba(76,217,140,.16);border-color:rgba(76,217,140,.5);color:#95f5bf}
+.actBtn.trade{background:rgba(255,210,63,.14);border-color:rgba(255,210,63,.45);color:#ffe484}
+
+.devRow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px}
+.devBtn{padding:9px 6px;border-radius:11px;border:1px solid var(--line);background:#122444;color:var(--text);font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.devBtn.next{background:linear-gradient(135deg,#2557a7,#1b3e78);border-color:rgba(124,178,255,.55);color:#fff}
+.devBtn:disabled{opacity:.38}
+
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row button{padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:12.5px;font-weight:700}
+.big{font-family:Jua,system-ui,sans-serif;font-size:40px;color:var(--gold);text-align:center;margin:8px 0}
+</style>
+</head>
+<body>
+<div id="app">
+  <!-- Title -->
+  <div id="title" class="screen">
+    <div class="box">
+      <div class="logo">🌍 실제 세계지도 전략 게임<span>전 세계 178개국 · 진짜 국경선!</span></div>
+      <p class="tag">원하는 나라를 골라 시작하고, 지도에서 나라 모양을 눌러 전쟁·동맹·무역을 하세요!</p>
+      <input id="pickSearch" class="searchBox" type="text" placeholder="나라 검색 (예: 대한민국, 미국, 일본, France)">
+      <div id="pickGrid" class="pickGrid"></div>
+      <div style="display:grid;gap:8px">
+        <button type="button" class="btn primary" data-mode="normal">🚀 선택한 나라로 시작하기</button>
+        <button type="button" class="btn" data-mode="maker" style="text-align:center">🔧 제작자 모드 (치트 창 열기)</button>
+        <button type="button" id="titleFsBtn" class="btn ghost">⛶ 전체 화면</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top HUD -->
+  <div id="hudTop">
+    <div class="pill">📅 <b id="turnText">1턴</b></div>
+    <div class="pill">💰 <b id="moneyText">400</b></div>
+    <div class="pill">🪖 <b id="armyText">125</b></div>
+    <div class="pill">🌍 <b id="ctrlText">1/178</b></div>
+    <button type="button" id="makerBtn" class="smBtn cheat hide">치트 ✨</button>
+    <button type="button" id="fsBtn" class="smBtn">⛶</button>
+    <button type="button" id="exitBtn" class="smBtn">나가기</button>
+  </div>
+
+  <!-- Map -->
+  <div id="mapWrap">
+    <svg id="mapSvg" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid meet"></svg>
+    <div id="logBanner">지도를 드래그·확대해서 아무 나라나 눌러 보세요!</div>
+    <div id="zoomBtns">
+      <button type="button" id="zIn">+</button>
+      <button type="button" id="zOut">−</button>
+      <button type="button" id="zReset">⌖</button>
+    </div>
+  </div>
+
+  <!-- Bottom Control Panel -->
+  <div id="bottomPanel">
+    <div id="countryInfo">
+      <div>
+        <div id="cName">🇰🇷 대한민국</div>
+        <div id="cMeta">지도에서 아무 나라나 누르면 전쟁·동맹 버튼이 열려요</div>
+      </div>
+      <div class="pill" id="cStatPill">군사력 125</div>
+    </div>
+    <div class="actRow">
+      <button type="button" id="btnWar" class="actBtn war" disabled>⚔️ 전쟁</button>
+      <button type="button" id="btnAlly" class="actBtn ally" disabled>🤝 동맹</button>
+      <button type="button" id="btnTrade" class="actBtn trade" disabled>💰 무역</button>
+    </div>
+    <div class="devRow">
+      <button type="button" id="btnTrain" class="devBtn">🪖 군사 +30 (80💰)</button>
+      <button type="button" id="btnEcon" class="devBtn">🏭 경제 +25 (70💰)</button>
+      <button type="button" id="btnNext" class="devBtn next">⏭️ 다음 턴</button>
+    </div>
+  </div>
+
+  <!-- Cheat Modal -->
+  <div id="cheatModal" class="screen hide">
+    <div class="box">
+      <h2 style="color:var(--gold);margin-bottom:6px">✨ 세계 정복 치트 창</h2>
+      <p class="tag" style="margin:0 0 12px">원하는 걸 공짜로 고르고 닫기를 누르면 시작해요!</p>
+      <div class="row"><span>💰 자금 +10,000</span><button type="button" data-cheat="money">받기</button></div>
+      <div class="row"><span>🪖 군사력 +1,000</span><button type="button" data-cheat="army">받기</button></div>
+      <div class="row"><span>🤝 전 세계 178개국 동맹</span><button type="button" data-cheat="allyAll">적용</button></div>
+      <div class="row" style="border:none"><span>👑 전 세계 내 영토로 통일</span><button type="button" data-cheat="winAll">적용</button></div>
+      <button type="button" id="closeCheat" class="btn primary" style="margin-top:12px">닫기 (게임 시작)</button>
+    </div>
+  </div>
+
+  <!-- Victory -->
+  <div id="over" class="screen hide">
+    <div class="box">
+      <h2 id="overTitle" style="color:var(--gold);font-size:26px;text-align:center">세계 통일!</h2>
+      <div class="big" id="overBig">👑</div>
+      <p class="tag" id="overSub" style="text-align:center"></p>
+      <button type="button" id="overAgain" class="btn primary" style="margin-bottom:8px">다시 시작</button>
+      <button type="button" id="overHome" class="btn ghost">나라 다시 고르기</button>
+    </div>
+  </div>
+</div>
+
+<script src="world.js"></script>
+<script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const BASE_NATIONS=window.WORLD_NATIONS||[];
+
+let myId='KOR', nations=[], selId='JPN', turn=1, money=400, income=90, maker=false;
+let vx=0, vy=0, vw=1000, vh=500;
+
+/* Country picker */
+const pickGrid=$('pickGrid');
+function renderPicker(filter){
+  const q=(filter||'').trim().toLowerCase();
+  pickGrid.innerHTML='';
+  const sorted=BASE_NATIONS.slice().sort((a,b)=>(a.flag==='🏳️')-(b.flag==='🏳️')||b.pwr-a.pwr);
+  sorted.forEach(n=>{
+    if(q && !n.name.toLowerCase().includes(q) && !n.id.toLowerCase().includes(q)) return;
+    const b=document.createElement('button');
+    b.className='pickBtn'+(n.id===myId?' on':'');
+    b.textContent=n.flag+' '+n.name;
+    b.addEventListener('click',()=>{
+      myId=n.id;
+      pickGrid.querySelectorAll('.pickBtn').forEach(x=>x.classList.remove('on'));
+      b.classList.add('on');
+    });
+    pickGrid.appendChild(b);
+  });
+}
+renderPicker('');
+$('pickSearch').addEventListener('input',e=>renderPicker(e.target.value));
+
+function myNation(){ return nations.find(n=>n.id===myId)||nations[0]; }
+function myArmy(){ return myNation()?myNation().pwr:0; }
+function allyBonus(){ return nations.filter(n=>n.st==='ally').reduce((s,n)=>s+Math.round(n.pwr*0.25),0); }
+function log(m){ $('logBanner').textContent=m; }
+
+function statusStyle(st){
+  if(st==='mine') return {fill:'#1e64c8',stroke:'#7cc2ff',label:'내 영토'};
+  if(st==='ally') return {fill:'#1c7a50',stroke:'#5ce69d',label:'동맹국'};
+  if(st==='war')  return {fill:'#8a2230',stroke:'#ff5e6e',label:'전쟁 중!'};
+  return {fill:'#1b3658',stroke:'rgba(140,190,255,.38)',label:'중립국'};
+}
+
+function updateViewBox(){
+  $('mapSvg').setAttribute('viewBox', `${vx} ${vy} ${vw} ${vh}`);
+}
+
+function buildMapOnce(){
+  const svg=$('mapSvg');
+  let html=`<defs>
+    <radialGradient id="oceanGrad" cx="50%" cy="45%" r="68%">
+      <stop offset="0%" stop-color="#0f2f59"/>
+      <stop offset="100%" stop-color="#051022"/>
+    </radialGradient>
+  </defs>
+  <rect x="-200" y="-100" width="1400" height="700" fill="url(#oceanGrad)"/>`;
+  for(let x=0;x<=1000;x+=100) html+=`<line x1="${x}" y1="0" x2="${x}" y2="500" stroke="rgba(140,190,255,.07)" stroke-width="0.8"/>`;
+  for(let y=0;y<=500;y+=50) html+=`<line x1="0" y1="${y}" x2="1000" y2="${y}" stroke="rgba(140,190,255,.07)" stroke-width="0.8"/>`;
+  html+=`<line x1="0" y1="250" x2="1000" y2="250" stroke="rgba(255,210,63,.12)" stroke-width="1" stroke-dasharray="5 5"/>`;
+
+  nations.forEach(n=>{
+    html+=`<path class="cpath" id="cp-${n.id}" data-id="${n.id}" d="${n.d}" stroke-linejoin="round"/>`;
+  });
+  html+=`<g id="selMarker"></g>`;
+  svg.innerHTML=html;
+
+  svg.querySelectorAll('.cpath').forEach(p=>{
+    p.addEventListener('click',e=>{
+      e.stopPropagation();
+      selId=p.dataset.id; syncAll();
+    });
+  });
+}
+
+function paintMap(){
+  const sw=Math.max(0.45, vw/1000*0.9);
+  nations.forEach(n=>{
+    const el=$('cp-'+n.id);
+    if(!el) return;
+    const s=statusStyle(n.st);
+    const isSel=(n.id===selId);
+    el.setAttribute('fill', s.fill);
+    el.setAttribute('stroke', isSel?'#ffd23f':s.stroke);
+    el.setAttribute('stroke-width', isSel?(sw*2.6):sw);
+  });
+  const sel=nations.find(n=>n.id===selId);
+  const mk=$('selMarker');
+  if(sel && mk){
+    const r=Math.max(2.5, vw/1000*4.5);
+    mk.innerHTML=`<circle cx="${sel.cx}" cy="${sel.cy}" r="${r}" fill="#ffd23f" stroke="#081224" stroke-width="${r*0.35}" pointer-events="none"/>`;
+  }
+  updateViewBox();
+}
+
+function syncPanel(){
+  const n=nations.find(x=>x.id===selId)||myNation();
+  const s=statusStyle(n.st);
+  $('cName').textContent=n.flag+' '+n.name+' · '+s.label;
+  if(n.id===myId){
+    $('cMeta').textContent='내 나라! 총 전력 '+myArmy()+' (동맹 +'+allyBonus()+') · 턴당 +'+income+'💰';
+  }else if(n.st==='mine'){
+    $('cMeta').textContent='우리가 정복한 영토 (턴당 세금 +20💰)';
+  }else if(n.st==='ally'){
+    $('cMeta').textContent='동맹국! 전쟁 시 전력 +'+Math.round(n.pwr*0.25)+' 지원';
+  }else if(n.st==='war'){
+    $('cMeta').textContent='전쟁 중! 총공격하거나 평화 협정 가능';
+  }else{
+    $('cMeta').textContent='전쟁하거나 동맹(100💰)·무역 가능';
+  }
+  $('cStatPill').textContent='군사력 '+n.pwr;
+
+  const isOther=(n.st!=='mine');
+  $('btnWar').disabled=!isOther;
+  $('btnWar').textContent=(n.st==='war')?'⚔️ 총공격':'⚔️ 전쟁';
+  $('btnAlly').disabled=!isOther||n.st==='ally'||money<100;
+  $('btnAlly').textContent=(n.st==='ally')?'🤝 동맹 중':'🤝 동맹(100)';
+  $('btnTrade').disabled=!isOther;
+  $('btnTrade').textContent=(n.st==='war')?'🕊️ 평화(60)':'💰 무역(+50)';
+  if(n.st==='war') $('btnTrade').disabled=money<60;
+
+  $('btnTrain').disabled=money<80;
+  $('btnEcon').disabled=money<70;
+
+  const mineCnt=nations.filter(x=>x.st==='mine'||x.st==='ally').length;
+  $('turnText').textContent=turn+'턴';
+  $('moneyText').textContent=money;
+  $('armyText').textContent=myArmy();
+  $('ctrlText').textContent=mineCnt+'/'+nations.length;
+}
+
+function syncAll(){
+  paintMap();
+  syncPanel();
+  if(nations.every(n=>n.st==='mine'||n.st==='ally')){
+    const me=myNation();
+    $('overTitle').textContent=me.flag+' '+me.name+' 세계 통일!';
+    $('overBig').textContent='👑';
+    $('overSub').textContent=turn+'턴 만에 전 세계 '+nations.length+'개국을 하나로 만들었어!';
+    $('over').classList.remove('hide');
+  }
+}
+
+/* Pan & Zoom */
+const mapWrap=$('mapWrap');
+let drag=false, moved=false, lx=0, ly=0;
+mapWrap.addEventListener('pointerdown',e=>{
+  if(e.target.closest('button')) return;
+  drag=true; moved=false; lx=e.clientX; ly=e.clientY;
+});
+window.addEventListener('pointermove',e=>{
+  if(!drag) return;
+  const dxPx=e.clientX-lx, dyPx=e.clientY-ly;
+  if(Math.hypot(dxPx,dyPx)>4) moved=true;
+  const r=mapWrap.getBoundingClientRect();
+  const dx=dxPx*(vw/r.width), dy=dyPx*(vh/r.height);
+  lx=e.clientX; ly=e.clientY;
+  vx=Math.max(-80,Math.min(1080-vw,vx-dx));
+  vy=Math.max(-40,Math.min(540-vh,vy-dy));
+  updateViewBox();
+});
+window.addEventListener('pointerup',()=>{drag=false;});
+
+$('zIn').addEventListener('click',()=>{
+  const nw=Math.max(180,vw*0.65), nh=Math.max(90,vh*0.65);
+  const sel=nations.find(n=>n.id===selId);
+  if(sel && vw>450){
+    vx=Math.max(0,Math.min(1000-nw, sel.cx-nw/2));
+    vy=Math.max(0,Math.min(500-nh, sel.cy-nh/2));
+  }else{
+    vx+=(vw-nw)/2; vy+=(vh-nh)/2;
+  }
+  vw=nw; vh=nh; paintMap();
+});
+$('zOut').addEventListener('click',()=>{
+  const nw=Math.min(1000,vw*1.45), nh=Math.min(500,vh*1.45);
+  vx=Math.max(0,Math.min(1000-nw,vx-(nw-vw)/2));
+  vy=Math.max(0,Math.min(500-nh,vy-(nh-vh)/2));
+  vw=nw; vh=nh; paintMap();
+});
+$('zReset').addEventListener('click',()=>{vx=0;vy=0;vw=1000;vh=500;paintMap();});
+
+/* Actions */
+$('btnWar').addEventListener('click',()=>{
+  const n=nations.find(x=>x.id===selId);
+  if(!n||n.st==='mine') return;
+  n.st='war';
+  const me=myNation();
+  const total=myArmy()+allyBonus()+Math.floor(Math.random()*25);
+  const enemy=n.pwr+Math.floor(Math.random()*20);
+  if(total>=enemy){
+    n.st='mine';
+    me.pwr=Math.max(40,me.pwr-Math.round(n.pwr*0.14));
+    money+=120; income+=20;
+    log('🎉 '+n.flag+' '+n.name+' 점령 성공! +120💰, 턴당 수입 +20!');
+  }else{
+    me.pwr=Math.max(25,me.pwr-25);
+    n.pwr=Math.max(30,n.pwr-20);
+    log('💥 '+n.name+'과(와) 치열한 전투! 군사력을 더 키워서 다시 공격해!');
+  }
+  syncAll();
+});
+
+$('btnAlly').addEventListener('click',()=>{
+  const n=nations.find(x=>x.id===selId);
+  if(!n||n.st==='mine'||n.st==='ally'||money<100) return;
+  money-=100; n.st='ally'; income+=12;
+  log('🤝 '+n.flag+' '+n.name+'과(와) 동맹! 전력 +'+Math.round(n.pwr*0.25)+' 지원');
+  syncAll();
+});
+
+$('btnTrade').addEventListener('click',()=>{
+  const n=nations.find(x=>x.id===selId);
+  if(!n||n.st==='mine') return;
+  if(n.st==='war'){
+    if(money<60) return;
+    money-=60; n.st='neutral';
+    log('🕊️ '+n.flag+' '+n.name+'과(와) 평화 협정 완료!');
+  }else{
+    money+=50;
+    log('💰 '+n.flag+' '+n.name+'과(와) 무역으로 +50💰!');
+  }
+  syncAll();
+});
+
+$('btnTrain').addEventListener('click',()=>{
+  if(money<80) return;
+  money-=80; myNation().pwr+=30;
+  log('🪖 군사 훈련 완료! 군사력 +30');
+  syncAll();
+});
+
+$('btnEcon').addEventListener('click',()=>{
+  if(money<70) return;
+  money-=70; income+=25;
+  log('🏭 경제 발전! 턴당 수입 +25💰');
+  syncAll();
+});
+
+$('btnNext').addEventListener('click',()=>{
+  turn++; money+=income;
+  nations.forEach(n=>{if(n.st!=='mine')n.pwr+=Math.floor(Math.random()*4);});
+  log('📅 '+turn+'턴! 세금 +'+income+'💰 들어왔어요.');
+  syncAll();
+});
+
+function startRun(mode){
+  maker=(mode==='maker');
+  nations=BASE_NATIONS.map(n=>Object.assign({},n,{st:(n.id===myId?'mine':'neutral')}));
+  selId=(myId==='JPN'?'KOR':'JPN');
+  turn=1; money=400; income=90;
+  vx=0;vy=0;vw=1000;vh=500;
+  $('title').classList.add('hide'); $('over').classList.add('hide');
+  $('makerBtn').classList.toggle('hide',!maker);
+  buildMapOnce();
+  syncAll();
+  if(maker) $('cheatModal').classList.remove('hide');
+}
+
+document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>startRun(b.dataset.mode)));
+$('exitBtn').addEventListener('click',()=>$('title').classList.remove('hide'));
+$('overAgain').addEventListener('click',()=>startRun(maker?'maker':'normal'));
+$('overHome').addEventListener('click',()=>{$('over').classList.add('hide');$('title').classList.remove('hide');});
+
+$('makerBtn').addEventListener('click',()=>$('cheatModal').classList.remove('hide'));
+$('closeCheat').addEventListener('click',()=>$('cheatModal').classList.add('hide'));
+document.querySelectorAll('[data-cheat]').forEach(b=>b.addEventListener('click',()=>{
+  const k=b.dataset.cheat;
+  if(k==='money') money+=10000;
+  if(k==='army') myNation().pwr+=1000;
+  if(k==='allyAll') nations.forEach(n=>{if(n.st!=='mine')n.st='ally';});
+  if(k==='winAll') nations.forEach(n=>{n.st='mine';});
+  syncAll();
+}));
+
+/* ── iOS 탭 안전망 ──────────────────────────────────────────
+   터치는 끝났는데 click 이벤트가 안 만들어지는 경우에만
+   같은 버튼을 대신 눌러 준다. click이 정상이면 아무 일도 없다. */
+(function(){
+  let downEl=null, downX=0, downY=0, lastEl=null, lastT=0;
+  document.addEventListener('pointerdown',function(e){
+    if(e.pointerType==='mouse'){ downEl=null; return; }
+    downEl=e.target; downX=e.clientX; downY=e.clientY;
+  },true);
+  document.addEventListener('pointerup',function(e){
+    const el=downEl; downEl=null;
+    if(!el||e.pointerType==='mouse') return;
+    if(Math.abs(e.clientX-downX)>12||Math.abs(e.clientY-downY)>12) return;
+    const btn=el.closest?el.closest('button'):null;
+    if(!btn||btn.disabled) return;
+    setTimeout(function(){
+      const t=Date.now();
+      if(btn===lastEl&&t-lastT<700) return;
+      lastT=t; lastEl=btn;
+      try{ btn.click(); }catch(err){}
+    },260);
+  },true);
+  document.addEventListener('click',function(e){
+    const b=e.target&&e.target.closest?e.target.closest('button'):null;
+    if(b){ lastEl=b; lastT=Date.now(); }
+  },true);
+})();
+
+async function toggleFs(){
+  const d=document.documentElement;
+  if(document.fullscreenElement||document.webkitFullscreenElement){
+    try{if(document.exitFullscreen)await document.exitFullscreen();else if(document.webkitExitFullscreen)document.webkitExitFullscreen();}catch(e){}
+  }else{
+    try{if(d.requestFullscreen)await d.requestFullscreen();else if(d.webkitRequestFullscreen)d.webkitRequestFullscreen();}catch(e){}
+  }
+}
+$('fsBtn').addEventListener('click',toggleFs);
+$('titleFsBtn').addEventListener('click',toggleFs);
+})();
+</script>
+</body>
+</html>
