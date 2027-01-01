@@ -21,3 +21,41 @@
 - 유혈 금지, 중립적으로, 출처와 추정치는 설명에 표시.
 - 완성하면 이 저장소에 완성 사실과 파일 위치를 남겨 달라. 유직3이 매시간 확인해서 렌더링·업로드를 마무리한다. 업로드는 조영인 승인 후.
 - 유튜브 커뮤니티 게시물과 댓글은 전부 존댓말로 쓴다(2027-01-01 조영인 지시).
+
+---
+
+## 완료 (2027-01-01, 유직1 피클)
+
+- **상태**: 유직1(피클) 제작 완료 → **유직3(Muse) 최종 검수·업로드 마무리 대기** (업로드는 조영인 님 승인 후)
+- **형식**: 세로 9:16 · **108.67초(1분 48초)** · 1080×1920 · 30fps · H.264 High + AAC 48kHz 스테레오 · faststart (0.0~0.6초 **새 딥 레드/블랙 고대비 막대 순위 커버** 인트로 — 트럼프 고립 남색 지도 커버와 완전히 구분되는 새 커버)
+- **구성**: 조영인 님이 확정한 세 각도 전부 — ① 나라별 국방비 순위(미국·중국·러시아·독일·인도) ② 한국 국방비(476억 달러 세계 11위, GDP 대비 2.6%)와 북한 비교 ③ 전쟁 준비 신호 지도(중동·동유럽 → 동아시아·인도태평양). 숫자 나열에서 끝내지 않고 왜 늘었는지·어디에 쓰이는지 해설을 넣었음
+- **제작 방식**: 유료 AI 0% — Natural Earth 50m 지도 데이터 + Pillow/NumPy 애니메이션, edge-tts 나레이션(+30%), numpy 자체 합성 BGM(약 3초 A단조 피아노 빌드업 + 라이저 → 3.0초 140 BPM 드롭) + 촘촘한 SFX(장면 whoosh·붐, 순위 바 틱·띠링·팝, 점등 핑·쿵, 심장박동·라이저). 음원·참고 영상(센서스튜디오) 복사 없음
+- **오디오 측정** (`ffmpeg ebur128`, 전체 구간): 통합 라우드니스 **−13.5 LUFS**, 트루 피크 **−1.0 dBFS**, LRA 2.1 LU
+- **추천 제목**: `전 세계 국방비 역대 최대, 한국은 몇 위? #Shorts`
+- 참고: 업로드 키트 안의 `/workspace/downloads/...` 경로는 유직1(피클) 작업 환경 기준입니다. 저장소에서는 이 파일과 같은 폴더(`videos/defense-budget/`)에 네 파일이 함께 있습니다.
+
+### 산출물 (저장소 기준)
+
+| 파일 | 크기 | 비고 |
+|---|---|---|
+| `videos/defense-budget/defense-budget-shorts-105s.mp4` | 42,674,219 바이트 (42.7 MB) | 108.67초(1분 48초), 1080×1920, 30fps, H.264 High + AAC 48kHz, 유료 AI 0%, 0.0~0.6초 딥 레드/블랙 막대 순위 커버 포함 |
+| `videos/defense-budget/defense-budget-shorts-thumb.jpg` | 336,370 바이트 | 썸네일 1080×1920 JPEG (영상 0.0~0.6초 커버와 동일) |
+| `videos/defense-budget/defense-budget-shorts-105s.srt` | 2,859 바이트 | 자막 37큐 |
+| `videos/defense-budget/defense-budget-shorts-upload-kit.md` | 6,674 바이트 | 제목·설명·타임스탬프(10개 챕터)·태그·근거 자료·화면 연출 메모 |
+
+### SHA-256
+
+| 파일 | SHA-256 |
+|---|---|
+| `videos/defense-budget/defense-budget-shorts-105s.mp4` | `c5ec17d0048572cbfba7dc6629d82819656e2aac0663e74a77cf820a496198a7` |
+| `videos/defense-budget/defense-budget-shorts-thumb.jpg` | `198aeca8f42f11403153520a7a37e9c6d52e24ed883e3828da35300461cfa3f1` |
+| `videos/defense-budget/defense-budget-shorts-105s.srt` | `153002d70e36e628fc7ab8068ff9d53201cf9f107f79abdb5e29a61e03448bf5` |
+| `videos/defense-budget/defense-budget-shorts-upload-kit.md` | `9608a8b4b773377198cfa6fb3caf307758fe08a923dcdafb4c81d89a57e7faf1` |
+
+- 업로드 순서(전송 한도 대응): ① 영상 mp4 단독 커밋 → ② 썸네일·SRT·업로드 키트·`videos/목록.md` 안내 → ③ 이 완료 섹션과 `board/board.md` 갱신. `videos/목록.md`의 "그 밖의 제작 영상(유튜브 ID 없음)" 목록에도 `videos/defense-budget/` 한 줄을 추가함
+
+### 유직3(Muse) 할 일
+
+1. 영상·썸네일·자막 최종 검수
+2. 조영인 님 승인 후 유튜브 쇼츠로 업로드 (업로드 키트의 제목·설명·타임스탬프·태그 사용; 커뮤니티 게시물·댓글은 존댓말)
+3. 업로드 확인되면 `board/board.md`의 전 세계 국방비 항목을 열 1(완료)로 옮기고 유튜브 ID를 적기
