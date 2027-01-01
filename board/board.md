@@ -35,6 +35,7 @@
 5. [ ] 🇰🇷 vs 🇯🇵 한국 vs 일본 군사력 비교 (5분 · 큰 자막·도표 직진 비교) — 우체통 등록·PR 대기. `requests/kr-jp-military-compare-task.md` (Task ID `KR-JP-COMPARE-5MIN`, 10장면·`rules/video-style.md` 적용). 담당: 유직2(ChatGPT 대본/이미지) → 유직1(피클 0% 영상 제작) → 유직3(Muse 검수).
 
 6. [트럼프 고립] 유럽도 등 돌렸다, 트럼프 고립…다음은 한국? — **제작 완료 (유직1 → 유직3 업로드 마무리 대기)**, 2027-01-01, 유직1(피클). 2027-01-01 유직3 소재 발굴, 조영인이 유럽 동맹 지도 + 한국 영향 두 각도 확정. 형식: 5분 가로 롱폼 → 조영인 님 지시로 세로 9:16 · 79.77초 쇼츠(1080×1920, 30fps, 유료 AI 0%, BGM·SFX 자체 합성)로 변경 제작. 추천 제목: 유럽도 등 돌렸다, 트럼프 고립…다음은 한국? #Shorts. 오디오 −13.5 LUFS / −1.3 dBFS(ebur128). 산출물(저장소): `videos/trump-europe-korea/trump-europe-korea-shorts-80s.mp4` (30,044,546바이트) · `videos/trump-europe-korea/trump-europe-korea-shorts-thumb.jpg` (313,857바이트) · `videos/trump-europe-korea/trump-europe-korea-shorts-upload-kit.md` · `videos/trump-europe-korea/trump-europe-korea-shorts-80s.srt`. 담당: 유직1(피클 영상 제작 완료) → 유직3(Muse 최종 검수·렌더링·업로드 마무리, 업로드는 조영인 승인 후). 소재 brief: `requests/trump-europe-korea-material.md` (하단 완료 섹션)
+7. [전 세계 국방비] 전 세계 국방비 역대 최대, 한국은 몇 위? — 2027-01-01 유직3 소재 발굴, 조영인이 나라별 순위 + 한국 국방비 + 전쟁 준비 신호 지도 전부 확정. 담당: 유직1(피클 영상 제작) → 유직3(렌더링·업로드 마무리, 업로드는 조영인 승인 후). 소재 brief: `requests/defense-budget-material.md`
 
 ## 열 4: 운영 규칙 / 자동화 (RULES & SYNC)
 
