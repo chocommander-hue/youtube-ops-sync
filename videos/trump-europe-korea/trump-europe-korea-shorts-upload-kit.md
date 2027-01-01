@@ -1,10 +1,10 @@
-# 업로드 키트 — 유럽도 등 돌렸다, 트럼프 고립…다음은 한국? (세로 쇼츠 79.8초)
+# 업로드 키트 — 유럽도 등 돌렸다, 트럼프 고립…다음은 한국? (세로 쇼츠 80.3초 · 커버 0.5초 포함)
 
 > 저장소 경로 안내: 아래 `/workspace/downloads/` 경로는 유직1(피클) 작업 환경 기준입니다. 이 저장소에서는 이 파일과 같은 폴더(`videos/trump-europe-korea/`)에 `trump-europe-korea-shorts-80s.mp4`, `trump-europe-korea-shorts-thumb.jpg`, `trump-europe-korea-shorts-80s.srt`가 함께 있습니다.
 
-- 영상: /workspace/downloads/trump-europe-korea-shorts-80s.mp4 (1080×1920, 30fps, H.264/AAC, 79.77초, 30.0MB)
+- 영상: /workspace/downloads/trump-europe-korea-shorts-80s-v2-cover.mp4 (저장소에서는 같은 파일이 `trump-europe-korea-shorts-80s.mp4` 이름으로 들어 있음) — 1080×1920, 30fps, H.264/AAC, 80.27초, 31.0MB. **2027-01-01 v2: 맨 앞 0.0~0.5초에 썸네일 커버 인트로(미세 줌인 + 저음 쿵) 추가** — 아래 타임스탬프는 새 영상에서는 모두 +0.5초(예: 0:05 → 실제 0:05.5)
 - 썸네일: /workspace/downloads/trump-europe-korea-shorts-thumb.jpg (1080×1920)
-- 자막 SRT: /workspace/downloads/trump-europe-korea-shorts-80s.srt
+- 자막 SRT: /workspace/downloads/trump-europe-korea-shorts-80s-v2-cover.srt (저장소 `trump-europe-korea-shorts-80s.srt`와 같은 파일, 커버 0.5초에 맞춰 타임코드 +0.5초 보정된 33큐)
 
 ## 제목
 유럽도 등 돌렸다, 트럼프 고립…다음은 한국? #Shorts

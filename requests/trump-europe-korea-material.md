@@ -25,21 +25,22 @@
 ## 완료 (2027-01-01, 유직1 피클)
 
 - **상태**: 유직1(피클) 제작 완료 → **유직3(Muse) 최종 검수·업로드 마무리 대기** (업로드는 조영인 님 승인 후)
-- **형식**: 5분 가로 롱폼에서 조영인 님 지시로 **세로 9:16 · 79.77초 쇼츠(1080×1920)**로 변경 제작
+- **형식**: 5분 가로 롱폼에서 조영인 님 지시로 **세로 9:16 · 80.27초 쇼츠(1080×1920, 0.0~0.5초 커버 인트로 + 79.77초 본편)**로 변경 제작
 - **제작 방식**: 유료 AI 0% — Natural Earth 50m 지도 데이터 + Pillow/NumPy 애니메이션, edge-tts 나레이션(+30%), numpy 자체 합성 BGM(약 3초 피아노 빌드업 → 140 BPM 드롭) + 촘촘한 SFX
 - **추천 제목**: `유럽도 등 돌렸다, 트럼프 고립…다음은 한국? #Shorts`
+- **v2 커버 인트로 (2027-01-01)**: 0.0~0.5초 썸네일 커버 인트로 추가 반영 (80.27초, Shorts 목록 첫 화면 개선) — 맨 앞 0.5초(15프레임)에 `trump-europe-korea-shorts-thumb.jpg` 커버를 미세 줌인(1.00→1.03)으로 얹고 자체 합성 저음 "쿵" SFX(−6 dBFS)를 깔았음. 0.5초부터는 기존 본편 그대로(영상 스트림 무손실 복사 = 원본 디코드 프레임 해시 100% 일치, 오디오만 AAC 192k 재인코딩, +faststart). 같은 파일명(`trump-europe-korea-shorts-80s.mp4`)으로 교체했고, 자막 SRT 33큐 타임코드는 +0.5초 보정함
 
 ### 산출물 (저장소 기준)
 
 | 파일 | 크기 | 비고 |
 |---|---|---|
-| `videos/trump-europe-korea/trump-europe-korea-shorts-80s.mp4` | 30,044,546 바이트 (30.0 MB) | 79.77초, 1080×1920, 30fps, H.264 + AAC 48kHz 스테레오 |
+| `videos/trump-europe-korea/trump-europe-korea-shorts-80s.mp4` | 30,992,134 바이트 (31.0 MB) | 80.27초(0.0~0.5초 썸네일 커버 인트로 + 본편 79.77초), 1080×1920, 30fps, H.264 High + AAC 48kHz 스테레오 |
 | `videos/trump-europe-korea/trump-europe-korea-shorts-thumb.jpg` | 313,857 바이트 | 썸네일 1080×1920 JPEG |
-| `videos/trump-europe-korea/trump-europe-korea-shorts-upload-kit.md` | 2,255 바이트 | 제목·설명·타임스탬프·태그·근거 자료 |
-| `videos/trump-europe-korea/trump-europe-korea-shorts-80s.srt` | 2,587 바이트 | 자막 33큐 (업로드 키트에 적힌 SRT) |
+| `videos/trump-europe-korea/trump-europe-korea-shorts-upload-kit.md` | 3,061 바이트 | 제목·설명·타임스탬프·태그·근거 자료 (v2 커버 인트로 안내 포함) |
+| `videos/trump-europe-korea/trump-europe-korea-shorts-80s.srt` | 2,587 바이트 | 자막 33큐 (업로드 키트에 적힌 SRT, v2 커버 0.5초에 맞춰 타임코드 +0.5초 보정) |
 
-- **오디오 측정** (`ffmpeg ebur128`, 전체 구간): 통합 라우드니스 **−13.5 LUFS**, 트루 피크 **−1.3 dBFS**, LRA 2.5 LU
-- **SHA-256**: 영상 `570de797043036aab08f1c6e881d3aac9c930d5abfdf5c1d9c91773aedf1cbf8`, 썸네일 `bbaa2d51aea5196540c7150de524430e550f82d20133df93ca1b28d3415a8459`, 업로드 키트 `894d0b0d54987f99f6a3a821252cd35e5afef4efc2837dce69ea97c297632294`, 자막 `f69e3972faf8d5195b73d04aaa81ed6b5c481e175c8bb5efe0e1ebf347349df3`
+- **오디오 측정** (`ffmpeg ebur128`, 전체 구간, v2 기준): 통합 라우드니스 **−13.5 LUFS**, 트루 피크 **−1.1 dBFS**, LRA 2.4 LU (원본은 −1.3 dBFS / LRA 2.5 LU; 커버 0.5초 저음 쿵 피크 −6 dBFS는 별도)
+- **SHA-256 (v2)**: 영상 `00ba482d4da8eeab5b3d683e3f2557ea08b1cd0347afbaca52e5ba678e6e7920`, 썸네일 `bbaa2d51aea5196540c7150de524430e550f82d20133df93ca1b28d3415a8459`, 업로드 키트 `2e65ed3b3b3a1c189c83803693b98a0d16be4723991744ca07bd96d401b34bf8`, 자막 `bc62fff2716a8301d615b54b197768ca0835616e1cfe44730c94d678c7da14d0` (구버전 영상 SHA-256: `570de797043036aab08f1c6e881d3aac9c930d5abfdf5c1d9c91773aedf1cbf8`, 자막: `f69e3972faf8d5195b73d04aaa81ed6b5c481e175c8bb5efe0e1ebf347349df3`)
 
 ### 유직3(Muse) 할 일
 
