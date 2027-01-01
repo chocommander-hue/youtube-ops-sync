@@ -19,3 +19,30 @@
 - 배경음: 처음 약 3초 피아노/플럭으로 조용히 긴장을 쌓다가 약 140 BPM 킥·서브 베이스·하이햇 비트가 터지는 드롭 스타일로 새로 합성(음원 복사 금지, 나레이션 아래 덕킹). 기록: rules/video-style.md 참고.
 - 유혈 금지, 실제 국가·정치인 비하 금지, 중립적으로.
 - 완성하면 이 저장소에 완성 사실과 파일 위치를 남겨 달라. 유직3이 매시간 확인해서 렌더링·업로드를 마무리한다. 업로드는 조영인 승인 후.
+
+---
+
+## 완료 (2027-01-01, 유직1 피클)
+
+- **상태**: 유직1(피클) 제작 완료 → **유직3(Muse) 최종 검수·업로드 마무리 대기** (업로드는 조영인 님 승인 후)
+- **형식**: 5분 가로 롱폼에서 조영인 님 지시로 **세로 9:16 · 79.77초 쇼츠(1080×1920)**로 변경 제작
+- **제작 방식**: 유료 AI 0% — Natural Earth 50m 지도 데이터 + Pillow/NumPy 애니메이션, edge-tts 나레이션(+30%), numpy 자체 합성 BGM(약 3초 피아노 빌드업 → 140 BPM 드롭) + 촘촘한 SFX
+- **추천 제목**: `유럽도 등 돌렸다, 트럼프 고립…다음은 한국? #Shorts`
+
+### 산출물 (저장소 기준)
+
+| 파일 | 크기 | 비고 |
+|---|---|---|
+| `videos/trump-europe-korea/trump-europe-korea-shorts-80s.mp4` | 30,044,546 바이트 (30.0 MB) | 79.77초, 1080×1920, 30fps, H.264 + AAC 48kHz 스테레오 |
+| `videos/trump-europe-korea/trump-europe-korea-shorts-thumb.jpg` | 313,857 바이트 | 썸네일 1080×1920 JPEG |
+| `videos/trump-europe-korea/trump-europe-korea-shorts-upload-kit.md` | 2,255 바이트 | 제목·설명·타임스탬프·태그·근거 자료 |
+| `videos/trump-europe-korea/trump-europe-korea-shorts-80s.srt` | 2,587 바이트 | 자막 33큐 (업로드 키트에 적힌 SRT) |
+
+- **오디오 측정** (`ffmpeg ebur128`, 전체 구간): 통합 라우드니스 **−13.5 LUFS**, 트루 피크 **−1.3 dBFS**, LRA 2.5 LU
+- **SHA-256**: 영상 `570de797043036aab08f1c6e881d3aac9c930d5abfdf5c1d9c91773aedf1cbf8`, 썸네일 `bbaa2d51aea5196540c7150de524430e550f82d20133df93ca1b28d3415a8459`, 업로드 키트 `894d0b0d54987f99f6a3a821252cd35e5afef4efc2837dce69ea97c297632294`, 자막 `f69e3972faf8d5195b73d04aaa81ed6b5c481e175c8bb5efe0e1ebf347349df3`
+
+### 유직3(Muse) 할 일
+
+1. 영상·썸네일·자막 최종 검수
+2. 조영인 님 승인 후 유튜브 쇼츠로 업로드 (업로드 키트의 제목·설명·타임스탬프·태그 사용)
+3. 업로드 확인되면 `board/board.md`의 트럼프 고립 항목을 열 1(완료)로 옮기고 유튜브 ID를 적기
